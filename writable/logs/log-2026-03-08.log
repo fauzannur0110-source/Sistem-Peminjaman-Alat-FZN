@@ -1,0 +1,772 @@
+DEBUG - 2026-03-08 07:26:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:26:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:26:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:26:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:26:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:26:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:26:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:26:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:26:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:26:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:32:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:32:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:32:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:34:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:34:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:34:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:34:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:35:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:35:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:35:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:35:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:43:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:43:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:43:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:43:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:43:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:43:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:43:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:44:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:44:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:46:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:46:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:49:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:49:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:49:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:50:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:50:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:50:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:50:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:51:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:51:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 07:52:05 --> ParseError: Unclosed '{' on line 9
+[Method: GET, Route: admin/inventory]
+in APPPATH\Controllers\Admin\Inventory.php on line 208.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp new\\htdocs\\UKK\\app\\Controllers\\Admin\\Inventory.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Admin\\Inventory')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Admin\\Inventory')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Admin\\Inventory', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 07:52:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:52:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:55:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:55:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:56:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:56:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:56:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:57:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:57:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:57:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:57:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:57:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:57:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:57:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:57:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:57:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 07:58:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 08:06:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 08:06:17 --> ValueError: max(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: admin/tools]
+in APPPATH\Views\Admin\tools_view.php on line 1167.
+ 1 APPPATH\Views\Admin\tools_view.php(1167): max([])
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(41): view('admin/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 08:07:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 08:07:55 --> ErrorException: Undefined array key "jumlah_alat"
+[Method: GET, Route: admin/tools]
+in APPPATH\Views\Admin\tools_view.php on line 1358.
+ 1 APPPATH\Views\Admin\tools_view.php(1358): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "jumlah_alat"', 'C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php', 1358)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(41): view('admin/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 08:09:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 08:09:14 --> ErrorException: Undefined array key "jumlah_alat"
+[Method: GET, Route: admin/tools]
+in APPPATH\Views\Admin\tools_view.php on line 1376.
+ 1 APPPATH\Views\Admin\tools_view.php(1376): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "jumlah_alat"', 'C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php', 1376)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(41): view('admin/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 08:10:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 08:10:12 --> ErrorException: Undefined array key "jumlah_alat"
+[Method: GET, Route: admin/tools]
+in APPPATH\Views\Admin\tools_view.php on line 1420.
+ 1 APPPATH\Views\Admin\tools_view.php(1420): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "jumlah_alat"', 'C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php', 1420)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(41): view('admin/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 08:16:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 08:16:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 08:16:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 08:16:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 08:16:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 08:17:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:12:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:12:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:12:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:13:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:13:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:17:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:18:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:21:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:21:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 15:21:50 --> ParseError: syntax error, unexpected token "else"
+[Method: GET, Route: admin/tools]
+in APPPATH\Views\Admin\tools_view.php on line 1486.
+ 1 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_view', [], true)
+ 3 APPPATH\Controllers\Admin\Tools.php(41): view('admin/tools_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 15:22:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 15:22:32 --> ErrorException: Undefined array key "jumlah_alat"
+[Method: GET, Route: admin/tools]
+in APPPATH\Views\Admin\tools_view.php on line 1387.
+ 1 APPPATH\Views\Admin\tools_view.php(1387): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "jumlah_alat"', 'C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php', 1387)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(41): view('admin/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 15:24:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:27:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:27:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:27:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:28:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:28:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:28:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:28:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:28:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:28:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:29:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:31:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 15:31:11 --> ErrorException: Undefined array key "jumlah_alat"
+[Method: GET, Route: admin/tools]
+in APPPATH\Views\Admin\tools_view.php on line 1437.
+ 1 APPPATH\Views\Admin\tools_view.php(1437): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "jumlah_alat"', 'C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php', 1437)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(41): view('admin/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 15:31:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 15:31:18 --> ErrorException: Undefined array key "jumlah_alat"
+[Method: GET, Route: admin/tools]
+in APPPATH\Views\Admin\tools_view.php on line 1437.
+ 1 APPPATH\Views\Admin\tools_view.php(1437): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "jumlah_alat"', 'C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php', 1437)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(41): view('admin/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 15:31:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:32:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:32:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:32:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:32:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:32:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:33:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:33:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-03-08 15:33:26 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-03-08 15:33:26 --> Jumlah data ditemukan: 8
+INFO - 2026-03-08 15:33:26 --> Data peminjaman ID 20: User ID = 8
+INFO - 2026-03-08 15:33:26 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-03-08 15:33:26 --> Data peminjaman ID 19: User ID = 14
+INFO - 2026-03-08 15:33:26 --> Nama peminjam: Agus Saiful
+INFO - 2026-03-08 15:33:26 --> Data peminjaman ID 18: User ID = 14
+INFO - 2026-03-08 15:33:26 --> Nama peminjam: Agus Saiful
+INFO - 2026-03-08 15:33:26 --> Data peminjaman ID 17: User ID = 14
+INFO - 2026-03-08 15:33:26 --> Nama peminjam: Agus Saiful
+INFO - 2026-03-08 15:33:26 --> Data peminjaman ID 16: User ID = 14
+INFO - 2026-03-08 15:33:26 --> Nama peminjam: Agus Saiful
+INFO - 2026-03-08 15:33:26 --> Data peminjaman ID 15: User ID = 14
+INFO - 2026-03-08 15:33:26 --> Nama peminjam: Agus Saiful
+INFO - 2026-03-08 15:33:26 --> Data peminjaman ID 14: User ID = 14
+INFO - 2026-03-08 15:33:26 --> Nama peminjam: Agus Saiful
+INFO - 2026-03-08 15:33:26 --> Data peminjaman ID 13: User ID = 8
+INFO - 2026-03-08 15:33:26 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-03-08 15:33:26 --> Total peminjaman ditemukan: 8
+INFO - 2026-03-08 15:33:26 --> Sample data: Array
+(
+    [id_peminjaman] => 20
+    [id_user] => 8
+    [tanggal_pinjam] => 2026-03-05
+    [tanggal_kembali] => 2026-03-12
+    [keterangan] => 
+    [status] => selesai
+    [created_at] => 2026-03-05 19:12:13
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 42
+                    [id_peminjaman] => 20
+                    [id_alat] => 13
+                    [jumlah] => 2
+                    [nama_alat] => Arduino Uno Starter Kit
+                    [kondisi] => baik
+                    [nama_kategori] => Komponen Elektronik
+                    [stok] => 25
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Arduino Uno Starter Kit (2 unit)
+    [nama_kategori] => Komponen Elektronik
+)
+
+DEBUG - 2026-03-08 15:33:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:33:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:33:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:33:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:33:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:33:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:33:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:34:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:34:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:34:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:34:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:34:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:35:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:35:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:35:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:37:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-08 15:37:50 --> mysqli_sql_exception: MySQL server has gone away in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `u`.`id_...', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `u`.`id_...')
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `u`.`id_...')
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_...', Array, false)
+#4 C:\xampp new\htdocs\UKK\app\Models\DetailPeminjam_model.php(154): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp new\htdocs\UKK\app\Controllers\Admin\Peminjam.php(41): App\Models\DetailPeminjam_model->getStats()
+#6 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->index()
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#13 {main}
+CRITICAL - 2026-03-08 15:37:50 --> CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+[Method: GET, Route: admin/peminjam]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`kelas`, COALESCE(SUM(pg.total_denda), 0) + COALESCE(SUM(dp.denda_kerusakan), 0) as total_denda
+FROM `users` `u`
+LEFT JOIN `peminjaman` `p` ON `p`.`id_user` = `u`.`id_user`
+LEFT JOIN `pengembalian` `pg` ON `pg`.`id_peminjaman` = `p`.`id_peminjaman`
+LEFT JOIN `detail_pengembalian` `dp` ON `dp`.`id_pengembalian` = `pg`.`id_pengembalian`
+WHERE `u`.`id_role` = :u.id_role:
+GROUP BY `u`.`id_user`
+HAVING `total_denda` > :total_denda:
+ORDER BY `total_denda` DESC
+ LIMIT 5', [...], false)
+ 2 APPPATH\Models\DetailPeminjam_model.php(154): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Peminjam.php(41): App\Models\DetailPeminjam_model->getStats()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-03-08 15:37:50 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`kelas`, COALESCE(SUM(pg.total_denda), 0) + COALESCE(SUM(dp.denda_kerusakan), 0) as total_denda
+FROM `users` `u`
+LEFT JOIN `peminjaman` `p` ON `p`.`id_user` = `u`.`id_user`
+LEFT JOIN `pengembalian` `pg` ON `pg`.`id_peminjaman` = `p`.`id_peminjaman`
+LEFT JOIN `detail_pengembalian` `dp` ON `dp`.`id_pengembalian` = `pg`.`id_pengembalian`
+WHERE `u`.`id_role` = 3
+GROUP BY `u`.`id_user`
+HAVING `total_denda` > 0
+ORDER BY `total_denda` DESC
+ LIMIT 5')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`kelas`, COALESCE(SUM(pg.total_denda), 0) + COALESCE(SUM(dp.denda_kerusakan), 0) as total_denda
+FROM `users` `u`
+LEFT JOIN `peminjaman` `p` ON `p`.`id_user` = `u`.`id_user`
+LEFT JOIN `pengembalian` `pg` ON `pg`.`id_peminjaman` = `p`.`id_peminjaman`
+LEFT JOIN `detail_pengembalian` `dp` ON `dp`.`id_pengembalian` = `pg`.`id_pengembalian`
+WHERE `u`.`id_role` = 3
+GROUP BY `u`.`id_user`
+HAVING `total_denda` > 0
+ORDER BY `total_denda` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`kelas`, COALESCE(SUM(pg.total_denda), 0) + COALESCE(SUM(dp.denda_kerusakan), 0) as total_denda
+FROM `users` `u`
+LEFT JOIN `peminjaman` `p` ON `p`.`id_user` = `u`.`id_user`
+LEFT JOIN `pengembalian` `pg` ON `pg`.`id_peminjaman` = `p`.`id_peminjaman`
+LEFT JOIN `detail_pengembalian` `dp` ON `dp`.`id_pengembalian` = `pg`.`id_pengembalian`
+WHERE `u`.`id_role` = :u.id_role:
+GROUP BY `u`.`id_user`
+HAVING `total_denda` > :total_denda:
+ORDER BY `total_denda` DESC
+ LIMIT 5', [...], false)
+ 4 APPPATH\Models\DetailPeminjam_model.php(154): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Peminjam.php(41): App\Models\DetailPeminjam_model->getStats()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-03-08 15:37:50 --> [Caused by] mysqli_sql_exception: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`kelas`, COALESCE(SUM(pg.total_denda), 0) + COALESCE(SUM(dp.denda_kerusakan), 0) as total_denda
+FROM `users` `u`
+LEFT JOIN `peminjaman` `p` ON `p`.`id_user` = `u`.`id_user`
+LEFT JOIN `pengembalian` `pg` ON `pg`.`id_peminjaman` = `p`.`id_peminjaman`
+LEFT JOIN `detail_pengembalian` `dp` ON `dp`.`id_pengembalian` = `pg`.`id_pengembalian`
+WHERE `u`.`id_role` = 3
+GROUP BY `u`.`id_user`
+HAVING `total_denda` > 0
+ORDER BY `total_denda` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`kelas`, COALESCE(SUM(pg.total_denda), 0) + COALESCE(SUM(dp.denda_kerusakan), 0) as total_denda
+FROM `users` `u`
+LEFT JOIN `peminjaman` `p` ON `p`.`id_user` = `u`.`id_user`
+LEFT JOIN `pengembalian` `pg` ON `pg`.`id_peminjaman` = `p`.`id_peminjaman`
+LEFT JOIN `detail_pengembalian` `dp` ON `dp`.`id_pengembalian` = `pg`.`id_pengembalian`
+WHERE `u`.`id_role` = 3
+GROUP BY `u`.`id_user`
+HAVING `total_denda` > 0
+ORDER BY `total_denda` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`kelas`, COALESCE(SUM(pg.total_denda), 0) + COALESCE(SUM(dp.denda_kerusakan), 0) as total_denda
+FROM `users` `u`
+LEFT JOIN `peminjaman` `p` ON `p`.`id_user` = `u`.`id_user`
+LEFT JOIN `pengembalian` `pg` ON `pg`.`id_peminjaman` = `p`.`id_peminjaman`
+LEFT JOIN `detail_pengembalian` `dp` ON `dp`.`id_pengembalian` = `pg`.`id_pengembalian`
+WHERE `u`.`id_role` = 3
+GROUP BY `u`.`id_user`
+HAVING `total_denda` > 0
+ORDER BY `total_denda` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`kelas`, COALESCE(SUM(pg.total_denda), 0) + COALESCE(SUM(dp.denda_kerusakan), 0) as total_denda
+FROM `users` `u`
+LEFT JOIN `peminjaman` `p` ON `p`.`id_user` = `u`.`id_user`
+LEFT JOIN `pengembalian` `pg` ON `pg`.`id_peminjaman` = `p`.`id_peminjaman`
+LEFT JOIN `detail_pengembalian` `dp` ON `dp`.`id_pengembalian` = `pg`.`id_pengembalian`
+WHERE `u`.`id_role` = :u.id_role:
+GROUP BY `u`.`id_user`
+HAVING `total_denda` > :total_denda:
+ORDER BY `total_denda` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\DetailPeminjam_model.php(154): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Peminjam.php(41): App\Models\DetailPeminjam_model->getStats()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 15:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-08 15:37:54 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'peminjaman_alat', 3306, '', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#4 C:\xampp new\htdocs\UKK\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp new\htdocs\UKK\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp new\htdocs\UKK\app\Models\User_model.php(24): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp new\htdocs\UKK\app\Controllers\Admin\Users.php(32): App\Models\User_model->getAllUsers()
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+#9 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+#10 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#3 C:\xampp new\htdocs\UKK\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp new\htdocs\UKK\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp new\htdocs\UKK\app\Models\User_model.php(24): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp new\htdocs\UKK\app\Controllers\Admin\Users.php(32): App\Models\User_model->getAllUsers()
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+#9 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#14 {main}
+CRITICAL - 2026-03-08 15:37:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: admin/users]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`.*, `roles`.`nama_role`
+FROM `users`
+JOIN `roles` ON `roles`.`id_role` = `users`.`id_role`
+ORDER BY `users`.`created_at` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Models\User_model.php(24): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH\Controllers\Admin\Users.php(32): App\Models\User_model->getAllUsers()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 15:37:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-08 15:37:59 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'peminjaman_alat', 3306, '', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#4 C:\xampp new\htdocs\UKK\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp new\htdocs\UKK\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp new\htdocs\UKK\app\Models\User_model.php(24): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp new\htdocs\UKK\app\Controllers\Admin\Users.php(32): App\Models\User_model->getAllUsers()
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+#9 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+#10 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#3 C:\xampp new\htdocs\UKK\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp new\htdocs\UKK\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp new\htdocs\UKK\app\Models\User_model.php(24): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp new\htdocs\UKK\app\Controllers\Admin\Users.php(32): App\Models\User_model->getAllUsers()
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+#9 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#14 {main}
+CRITICAL - 2026-03-08 15:37:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: admin/users]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`.*, `roles`.`nama_role`
+FROM `users`
+JOIN `roles` ON `roles`.`id_role` = `users`.`id_role`
+ORDER BY `users`.`created_at` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Models\User_model.php(24): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH\Controllers\Admin\Users.php(32): App\Models\User_model->getAllUsers()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 15:37:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-08 15:38:03 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'peminjaman_alat', 3306, '', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#4 C:\xampp new\htdocs\UKK\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp new\htdocs\UKK\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp new\htdocs\UKK\app\Models\User_model.php(24): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp new\htdocs\UKK\app\Controllers\Admin\Users.php(32): App\Models\User_model->getAllUsers()
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+#9 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+#10 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#3 C:\xampp new\htdocs\UKK\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp new\htdocs\UKK\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp new\htdocs\UKK\app\Models\User_model.php(24): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp new\htdocs\UKK\app\Controllers\Admin\Users.php(32): App\Models\User_model->getAllUsers()
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+#9 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#14 {main}
+CRITICAL - 2026-03-08 15:38:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: admin/users]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`.*, `roles`.`nama_role`
+FROM `users`
+JOIN `roles` ON `roles`.`id_role` = `users`.`id_role`
+ORDER BY `users`.`created_at` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Models\User_model.php(24): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH\Controllers\Admin\Users.php(32): App\Models\User_model->getAllUsers()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 15:38:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:38:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:39:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:39:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:42:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:42:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:42:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:43:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:43:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:43:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:44:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:44:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:44:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:44:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:44:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:44:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:45:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:45:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:45:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:45:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:46:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:46:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:46:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:46:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:47:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:47:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:47:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:47:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:47:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:48:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:48:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:48:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:49:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:49:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:50:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:50:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:50:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:50:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:50:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:53:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:53:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:55:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:55:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 15:55:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:06:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:07:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:11:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:11:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:11:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:12:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:12:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:13:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:14:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:14:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:14:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:14:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:14:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:15:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:15:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:15:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:19:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:19:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:19:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:20:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:20:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:20:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:20:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:20:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:20:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:20:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:21:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:21:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:21:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:21:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:21:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:21:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:22:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:22:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:22:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:22:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 16:22:44 --> Error: Call to undefined function App\Controllers\Admin\imagecreatefromjpeg()
+[Method: POST, Route: admin/users/store]
+in APPPATH\Controllers\Admin\Users.php on line 431.
+ 1 APPPATH\Controllers\Admin\Users.php(370): App\Controllers\Admin\Users->resizeImage('C:\\xampp new\\htdocs\\UKK\\public/uploads/foto_peminjam/temp_1772961764_69ad3fe49d14d.jpg', 500, 500)
+ 2 APPPATH\Controllers\Admin\Users.php(101): App\Controllers\Admin\Users->uploadPhoto(Object(CodeIgniter\HTTP\Files\UploadedFile), null, 'uzann123')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->store()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 16:22:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:22:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:32:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:32:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:33:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:33:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:33:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 16:33:22 --> Error: Call to undefined function App\Controllers\Admin\imagecreatefromjpeg()
+[Method: POST, Route: admin/users/store]
+in APPPATH\Controllers\Admin\Users.php on line 448.
+ 1 APPPATH\Controllers\Admin\Users.php(387): App\Controllers\Admin\Users->resizeImage('C:\\xampp new\\htdocs\\UKK\\public/uploads/foto_peminjam/user_15_1772962402_69ad4262116cc.jpg', 500, 500)
+ 2 APPPATH\Controllers\Admin\Users.php(106): App\Controllers\Admin\Users->uploadPhoto(Object(CodeIgniter\HTTP\Files\UploadedFile), 15, 'uzann123')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->store()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 16:48:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:48:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:48:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:48:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:49:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:49:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:49:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:49:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:49:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:49:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:49:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:49:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:50:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:50:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:51:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:51:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:51:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:51:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 16:51:35 --> Error: Call to undefined function App\Controllers\Admin\imagecreatefromjpeg()
+[Method: POST, Route: admin/users/store]
+in APPPATH\Controllers\Admin\Users.php on line 651.
+ 1 APPPATH\Controllers\Admin\Users.php(590): App\Controllers\Admin\Users->resizeImage('C:\\xampp new\\htdocs\\UKK\\public\\uploads/foto_peminjam/temp_fauzan_1772963495_69ad46a700a00.jpg', 500, 500)
+ 2 APPPATH\Controllers\Admin\Users.php(193): App\Controllers\Admin\Users->uploadPhoto(Object(CodeIgniter\HTTP\Files\UploadedFile), null, 'fauzan')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->store()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 16:53:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-08 16:53:06 --> Error: Call to undefined function App\Controllers\Admin\imagecreatefromjpeg()
+[Method: POST, Route: admin/users/store]
+in APPPATH\Controllers\Admin\Users.php on line 651.
+ 1 APPPATH\Controllers\Admin\Users.php(590): App\Controllers\Admin\Users->resizeImage('C:\\xampp new\\htdocs\\UKK\\public\\uploads/foto_peminjam/temp_fauzan_1772963586_69ad4702468c1.jpg', 500, 500)
+ 2 APPPATH\Controllers\Admin\Users.php(193): App\Controllers\Admin\Users->uploadPhoto(Object(CodeIgniter\HTTP\Files\UploadedFile), null, 'fauzan')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->store()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-03-08 16:53:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:53:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:53:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:53:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:53:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:53:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:53:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-08 16:53:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

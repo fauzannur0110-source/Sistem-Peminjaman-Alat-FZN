@@ -1,0 +1,1354 @@
+CRITICAL - 2026-01-16 00:22:33 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/users_edit_view.php"
+[Method: GET, Route: admin/users/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/users_edit_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 3 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 00:58:01 --> TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: admin/home]
+in APPPATH\Views\Admin\dashboard_view.php on line 768.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 4 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 00:58:01 --> [Caused by] ErrorException: Undefined variable $users
+in APPPATH\Views\Admin\dashboard_view.php on line 768.
+ 1 APPPATH\Views\Admin\dashboard_view.php(768): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php', 768)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 00:58:06 --> TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: admin/home]
+in APPPATH\Views\Admin\dashboard_view.php on line 768.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 4 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 00:58:06 --> [Caused by] ErrorException: Undefined variable $users
+in APPPATH\Views\Admin\dashboard_view.php on line 768.
+ 1 APPPATH\Views\Admin\dashboard_view.php(768): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php', 768)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 00:59:27 --> TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: admin/home]
+in APPPATH\Views\Admin\dashboard_view.php on line 768.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 4 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 00:59:27 --> [Caused by] ErrorException: Undefined variable $users
+in APPPATH\Views\Admin\dashboard_view.php on line 768.
+ 1 APPPATH\Views\Admin\dashboard_view.php(768): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php', 768)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:00:42 --> TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: admin/home]
+in APPPATH\Views\Admin\dashboard_view.php on line 672.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 4 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:00:42 --> [Caused by] ErrorException: Undefined variable $users
+in APPPATH\Views\Admin\dashboard_view.php on line 672.
+ 1 APPPATH\Views\Admin\dashboard_view.php(672): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php', 672)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:00:45 --> TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: admin/home]
+in APPPATH\Views\Admin\dashboard_view.php on line 672.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 4 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:00:45 --> [Caused by] ErrorException: Undefined variable $users
+in APPPATH\Views\Admin\dashboard_view.php on line 672.
+ 1 APPPATH\Views\Admin\dashboard_view.php(672): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php', 672)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:01:16 --> ErrorException: Undefined variable $roles
+[Method: GET, Route: admin/home]
+in APPPATH\Views\Admin\dashboard_view.php on line 264.
+ 1 APPPATH\Views\Admin\dashboard_view.php(264): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $roles', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php', 264)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:02:08 --> TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: admin/home]
+in APPPATH\Views\Admin\dashboard_view.php on line 557.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 4 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:02:08 --> [Caused by] ErrorException: Undefined variable $users
+in APPPATH\Views\Admin\dashboard_view.php on line 557.
+ 1 APPPATH\Views\Admin\dashboard_view.php(557): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php', 557)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:02:12 --> TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: admin/home]
+in APPPATH\Views\Admin\dashboard_view.php on line 557.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 4 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:02:12 --> [Caused by] ErrorException: Undefined variable $users
+in APPPATH\Views\Admin\dashboard_view.php on line 557.
+ 1 APPPATH\Views\Admin\dashboard_view.php(557): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php', 557)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:02:15 --> TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: admin/home]
+in APPPATH\Views\Admin\dashboard_view.php on line 557.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 4 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:02:15 --> [Caused by] ErrorException: Undefined variable $users
+in APPPATH\Views\Admin\dashboard_view.php on line 557.
+ 1 APPPATH\Views\Admin\dashboard_view.php(557): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php', 557)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:35:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/users_edit_view.php"
+[Method: GET, Route: admin/users/edit/4]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/users_edit_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 3 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('4')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:43:53 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/2]
+in APPPATH\Views\Admin\users_edit_view.php on line 659.
+ 1 APPPATH\Views\Admin\users_edit_view.php(659): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 659)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:45:33 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/4]
+in APPPATH\Views\Admin\users_edit_view.php on line 659.
+ 1 APPPATH\Views\Admin\users_edit_view.php(659): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 659)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:45:52 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/4]
+in APPPATH\Views\Admin\users_edit_view.php on line 659.
+ 1 APPPATH\Views\Admin\users_edit_view.php(659): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 659)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:45:53 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/4]
+in APPPATH\Views\Admin\users_edit_view.php on line 659.
+ 1 APPPATH\Views\Admin\users_edit_view.php(659): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 659)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:46:02 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/4]
+in APPPATH\Views\Admin\users_edit_view.php on line 659.
+ 1 APPPATH\Views\Admin\users_edit_view.php(659): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 659)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:46:22 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/4]
+in APPPATH\Views\Admin\users_edit_view.php on line 659.
+ 1 APPPATH\Views\Admin\users_edit_view.php(659): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 659)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:46:29 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/4]
+in APPPATH\Views\Admin\users_edit_view.php on line 659.
+ 1 APPPATH\Views\Admin\users_edit_view.php(659): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 659)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:46:35 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/4]
+in APPPATH\Views\Admin\users_edit_view.php on line 659.
+ 1 APPPATH\Views\Admin\users_edit_view.php(659): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 659)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 01:47:17 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/4]
+in APPPATH\Views\Admin\users_edit_view.php on line 659.
+ 1 APPPATH\Views\Admin\users_edit_view.php(659): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 659)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 02:42:12 --> ErrorException: Undefined array key "id_user"
+[Method: GET, Route: admin/users/edit/2]
+in APPPATH\Views\Admin\users_edit_view.php on line 544.
+ 1 APPPATH\Views\Admin\users_edit_view.php(544): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_user"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 544)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 02:47:59 --> ErrorException: Undefined array key "id_user"
+[Method: GET, Route: admin/users/edit/2]
+in APPPATH\Views\Admin\users_edit_view.php on line 561.
+ 1 APPPATH\Views\Admin\users_edit_view.php(561): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_user"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 561)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 02:48:00 --> ErrorException: Undefined array key "id_user"
+[Method: GET, Route: admin/users/edit/2]
+in APPPATH\Views\Admin\users_edit_view.php on line 561.
+ 1 APPPATH\Views\Admin\users_edit_view.php(561): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_user"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 561)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 02:58:13 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: admin/users/edit/2]
+in APPPATH\Views\Admin\users_edit_view.php on line 496.
+ 1 APPPATH\Views\Admin\users_edit_view.php(496): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php', 496)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(108): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 03:38:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/categories_edit_view.php"
+[Method: GET, Route: admin/categories/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/categories_edit_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/categories_edit_view', [], true)
+ 3 APPPATH\Controllers\Admin\Categories.php(93): view('admin/categories_edit_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Categories->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Categories))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 03:39:32 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/categories_edit_view.php"
+[Method: GET, Route: admin/categories/edit/2]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/categories_edit_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/categories_edit_view', [], true)
+ 3 APPPATH\Controllers\Admin\Categories.php(93): view('admin/categories_edit_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Categories->edit('2')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Categories))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 04:33:01 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/returns_report_view.php"
+[Method: GET, Route: admin/returns/monthlyReport]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/returns_report_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_report_view', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(302): view('admin/returns_report_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->monthlyReport()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:22:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/returns_create_view.php"
+[Method: GET, Route: admin/returns/create]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/returns_create_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_create_view', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(90): view('admin/returns_create_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->create()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:43:04 --> ErrorException: include_once(C:\xampp8.2\htdocs\latihan\app\Views/admin/css/dashboard_style.css): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 24.
+ 1 APPPATH\Views\Admin\activities_view.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include_once(C:\\xampp8.2\\htdocs\\latihan\\app\\Views/admin/css/dashboard_style.css): Failed to open stream: No such file or directory', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 24)
+ 2 APPPATH\Views\Admin\activities_view.php(24): include_once()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 6 APPPATH\Controllers\Admin\Activities.php(49): view('admin/activities_view', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:43:06 --> ErrorException: include_once(C:\xampp8.2\htdocs\latihan\app\Views/admin/css/dashboard_style.css): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 24.
+ 1 APPPATH\Views\Admin\activities_view.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include_once(C:\\xampp8.2\\htdocs\\latihan\\app\\Views/admin/css/dashboard_style.css): Failed to open stream: No such file or directory', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 24)
+ 2 APPPATH\Views\Admin\activities_view.php(24): include_once()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 6 APPPATH\Controllers\Admin\Activities.php(49): view('admin/activities_view', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:48:59 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(58): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:48:59 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(58): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:49:00 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(58): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:49:00 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(58): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:49:47 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(58): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:49:56 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(58): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:49:57 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(58): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:50:52 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(45): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:50:52 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(45): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 08:50:55 --> CodeIgniter\Pager\Exceptions\PagerException: "default" is not a valid Pager template.
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+ 2 SYSTEMPATH\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+ 3 APPPATH\Models\Log_model.php(45): CodeIgniter\Pager\Pager->makeLinks(1, 15, 11, 'default')
+ 4 APPPATH\Controllers\Admin\Activities.php(34): App\Models\Log_model->getLogs(null, null, null, null, 15, 1)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:02:07 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:02:07 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:02:08 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:02:08 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:02:08 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:02:08 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:02:08 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:02:08 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:02:11 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:02:11 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:05:00 --> Error in Activities controller: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:18:24 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:18:24 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:18:26 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:18:26 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:18:48 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:18:48 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:18:49 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:18:49 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:18:49 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:18:49 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:18:49 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:18:49 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:19:16 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:19:16 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:19:16 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:19:16 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(63): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:19:20 --> Error in Activities controller: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:26:35 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:26:35 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:26:41 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:26:41 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:26:59 --> Error in Activities controller: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:36:08 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:08 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:10 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:10 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:10 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:10 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:11 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:11 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:11 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:11 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:11 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:11 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:11 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:11 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:11 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:11 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:23 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:23 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:56 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:56 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:36:57 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:36:57 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:37:24 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:37:24 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:37:25 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:37:25 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:37:25 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:37:25 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:37:42 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:37:42 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:37:58 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:37:58 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:38:04 --> Error in Activities controller: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:38:09 --> Error in Activities controller: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 09:38:09 --> ErrorException: Undefined property: CodeIgniter\View\View::$request
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 625.
+ 1 APPPATH\Views\Admin\activities_view.php(625): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$request', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php', 625)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(66): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 09:45:33 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:53:47 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:53:50 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:53:52 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:53:54 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:54:02 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:54:08 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:54:48 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:55:06 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:55:18 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:55:42 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:56:09 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:56:51 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:57:29 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 09:57:31 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:01:56 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:02:06 --> Error in getLogs: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 10:02:57 --> ErrorException: Attempt to read property "nama" on array
+[Method: GET, Route: admin/activities]
+in APPPATH\Controllers\Admin\Activities.php on line 28.
+ 1 APPPATH\Controllers\Admin\Activities.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "nama" on array', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Controllers\\Admin\\Activities.php', 28)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 10:04:08 --> ErrorException: Undefined property: App\Controllers\Admin\Activities::$peminjamanModel
+[Method: GET, Route: admin/activities]
+in APPPATH\Controllers\Admin\Activities.php on line 29.
+ 1 APPPATH\Controllers\Admin\Activities.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Activities::$peminjamanModel', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Controllers\\Admin\\Activities.php', 29)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 10:05:37 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:05:42 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:06:02 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:09:58 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:10:02 --> Error in getLogs: "default" is not a valid Pager template.
+CRITICAL - 2026-01-16 10:10:34 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/categories_edit_view.php"
+[Method: GET, Route: admin/categories/edit/2]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/categories_edit_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/categories_edit_view', [], true)
+ 3 APPPATH\Controllers\Admin\Categories.php(93): view('admin/categories_edit_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Categories->edit('2')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Categories))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 10:11:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/tools_edit_view.php"
+[Method: GET, Route: admin/tools/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/tools_edit_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_edit_view', [], true)
+ 3 APPPATH\Controllers\Admin\Tools.php(110): view('admin/tools_edit_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 10:13:28 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:13:28 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:13:33 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:13:33 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:13:43 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:13:43 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:13:45 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:13:45 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:14:06 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:14:06 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:14:10 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:14:10 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:14:15 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:14:15 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:14:54 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:14:54 --> Error in Activities controller: Undefined variable $DateFrom
+CRITICAL - 2026-01-16 10:15:03 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/returns_report_view.php"
+[Method: GET, Route: admin/returns/monthlyReport]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/returns_report_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_report_view', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(302): view('admin/returns_report_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->monthlyReport()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-16 10:15:06 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/returns_create_view.php"
+[Method: GET, Route: admin/returns/create]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/returns_create_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_create_view', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(90): view('admin/returns_create_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->create()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-16 10:17:56 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:17:56 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:18:03 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:18:03 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:19:50 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:19:50 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:19:55 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:19:55 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:20:04 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:20:04 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:20:45 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:20:45 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:21:34 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:21:34 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:21:44 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:21:44 --> Error in Activities controller: Undefined variable $DateFrom
+CRITICAL - 2026-01-16 10:24:42 --> ErrorException: Cannot declare class App\Controllers\Admin\Activities, because the name is already in use
+[Method: GET, Route: admin/activities]
+in APPPATH\Models\Log_model.php on line 7.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2026-01-16 10:25:04 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:25:04 --> Error in Activities controller: Undefined variable $DateFrom
+ERROR - 2026-01-16 10:35:33 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:35:36 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:35:44 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:36:15 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:36:26 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:36:32 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:36:36 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:36:41 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:36:44 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:39:18 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:39:22 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:41:25 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:41:36 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:42:52 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:42:58 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:43:26 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:52:39 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 10:52:43 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 11:01:38 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-16 11:02:42 --> Error in getLogs: "default" is not a valid Pager template.

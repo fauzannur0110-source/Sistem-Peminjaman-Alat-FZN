@@ -1,0 +1,259 @@
+CRITICAL - 2026-01-21 04:01:10 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/loans_create_view.php"
+[Method: GET, Route: admin/loans/create]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/loans_create_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_create_view', [], true)
+ 3 APPPATH\Controllers\Admin\Loans.php(57): view('admin/loans_create_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->create()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 09:06:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat_view.php"
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(55): view('Peminjam/alat_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 09:58:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/pinjaman_view.php"
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/pinjaman_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(71): view('Peminjam/pinjaman_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 10:53:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/pinjaman_view.php"
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/pinjaman_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(71): view('Peminjam/pinjaman_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 10:54:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat_view.php"
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(55): view('Peminjam/alat_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 10:54:40 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat_view.php"
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(55): view('Peminjam/alat_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 11:44:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat_view.php"
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(55): view('Peminjam/alat_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 11:45:03 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat_view.php"
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(55): view('Peminjam/alat_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 11:56:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/pinjaman_view.php"
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/pinjaman_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(76): view('Peminjam/pinjaman_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-21 11:56:42 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjam\Dashboard_model.php(130): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Peminjam\Home.php(108): App\Models\Peminjam\Dashboard_model->ajukanPinjaman(Array)
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Peminjam\Home->ajukanPinjaman()
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+CRITICAL - 2026-01-21 11:56:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+[Method: POST, Route: peminjam/dashboard/ajukan-pinjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (:id_user:, :id_alat:, :tanggal_pinjam:, :tanggal_kembali:, :status:, :created_at:)', [...], false)
+ 2 APPPATH\Models\Peminjam\Dashboard_model.php(130): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Peminjam\Home.php(108): App\Models\Peminjam\Dashboard_model->ajukanPinjaman([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->ajukanPinjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 11:56:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:42\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:42\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (:id_user:, :id_alat:, :tanggal_pinjam:, :tanggal_kembali:, :status:, :created_at:)', [...], false)
+ 4 APPPATH\Models\Peminjam\Dashboard_model.php(130): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Peminjam\Home.php(108): App\Models\Peminjam\Dashboard_model->ajukanPinjaman([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->ajukanPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 11:56:42 --> [Caused by] mysqli_sql_exception: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:42\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:42\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:42\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (:id_user:, :id_alat:, :tanggal_pinjam:, :tanggal_kembali:, :status:, :created_at:)', [...], false)
+ 5 APPPATH\Models\Peminjam\Dashboard_model.php(130): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Peminjam\Home.php(108): App\Models\Peminjam\Dashboard_model->ajukanPinjaman([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->ajukanPinjaman()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-21 11:56:45 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjam\Dashboard_model.php(130): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Peminjam\Home.php(108): App\Models\Peminjam\Dashboard_model->ajukanPinjaman(Array)
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Peminjam\Home->ajukanPinjaman()
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+CRITICAL - 2026-01-21 11:56:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+[Method: POST, Route: peminjam/dashboard/ajukan-pinjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (:id_user:, :id_alat:, :tanggal_pinjam:, :tanggal_kembali:, :status:, :created_at:)', [...], false)
+ 2 APPPATH\Models\Peminjam\Dashboard_model.php(130): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Peminjam\Home.php(108): App\Models\Peminjam\Dashboard_model->ajukanPinjaman([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->ajukanPinjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 11:56:45 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:45\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:45\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (:id_user:, :id_alat:, :tanggal_pinjam:, :tanggal_kembali:, :status:, :created_at:)', [...], false)
+ 4 APPPATH\Models\Peminjam\Dashboard_model.php(130): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Peminjam\Home.php(108): App\Models\Peminjam\Dashboard_model->ajukanPinjaman([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->ajukanPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 11:56:45 --> [Caused by] mysqli_sql_exception: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:45\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:45\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (\'8\', \'5\', \'2026-01-21\', \'2026-01-28\', \'menunggu\', \'2026-01-21 11:56:45\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `peminjaman` (`id_user`, `id_alat`, `tanggal_pinjam`, `tanggal_kembali`, `status`, `created_at`) VALUES (:id_user:, :id_alat:, :tanggal_pinjam:, :tanggal_kembali:, :status:, :created_at:)', [...], false)
+ 5 APPPATH\Models\Peminjam\Dashboard_model.php(130): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Peminjam\Home.php(108): App\Models\Peminjam\Dashboard_model->ajukanPinjaman([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->ajukanPinjaman()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 11:56:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/pinjaman_view.php"
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/pinjaman_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(76): view('Peminjam/pinjaman_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-21 12:05:46 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/pinjaman_view.php"
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/pinjaman_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(76): view('Peminjam/pinjaman_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')

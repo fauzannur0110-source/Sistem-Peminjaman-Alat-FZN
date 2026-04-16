@@ -1,0 +1,1238 @@
+DEBUG - 2026-04-02 07:37:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 07:37:36 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+WARNING - 2026-04-02 07:37:36 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 07:37:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 07:37:56 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+WARNING - 2026-04-02 07:37:56 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 07:37:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:37:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-02 07:38:19 --> mysqli_sql_exception: Unknown column 'kondisi_kembali' in 'field list' in C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp 8.2 UKK\htdocs\peminjaman alat\app\Models\Peminjam\History_model.php(367): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2 UKK\htdocs\peminjaman alat\app\Controllers\Peminjam\History.php(150): App\Models\Peminjam\History_model->ajukanPengembalian('5', '3')
+#6 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('5')
+#7 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2 UKK\htdocs\peminjaman alat\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\rewrite.php(44): require_once('C:\\xampp 8.2 UK...')
+#13 {main}
+ERROR - 2026-04-02 07:38:19 --> mysqli_sql_exception: Table 'peminjaman_alat.activity_logs' doesn't exist in C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp 8.2 UKK\htdocs\peminjaman alat\app\Models\Peminjam\History_model.php(379): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2 UKK\htdocs\peminjaman alat\app\Controllers\Peminjam\History.php(150): App\Models\Peminjam\History_model->ajukanPengembalian('5', '3')
+#6 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('5')
+#7 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2 UKK\htdocs\peminjaman alat\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\rewrite.php(44): require_once('C:\\xampp 8.2 UK...')
+#13 {main}
+DEBUG - 2026-04-02 07:38:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:38:35 --> calculateDamageFines - detail_alat: [{"id_alat":"1","jumlah":"2","harga_beli":"4000000","kondisi_sekarang":"baik","nama_alat":"printer"},{"id_alat":"3","jumlah":"2","harga_beli":"500000","kondisi_sekarang":"baik","nama_alat":"router"}]
+DEBUG - 2026-04-02 07:38:35 --> calculateDamageFines - alat_conditions: {"3":{"baik":1,"rusak_ringan":1,"rusak_berat":0,"hilang":0},"1":{"baik":1,"rusak_ringan":1,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-02 07:38:35 --> [calculateDamageFines] Alat ID 1 (printer): Baik: 1, Rusak Ringan: 1, Rusak Berat: 0, Hilang: 0, Harga 4000000, Total Denda 2000000
+INFO - 2026-04-02 07:38:35 --> [calculateDamageFines] Alat ID 3 (router): Baik: 1, Rusak Ringan: 1, Rusak Berat: 0, Hilang: 0, Harga 500000, Total Denda 250000
+DEBUG - 2026-04-02 07:38:35 --> calculateDamageFines - detail_alat: [{"id_alat":"1","jumlah":"2","harga_beli":"4000000","kondisi_sekarang":"baik","nama_alat":"printer"},{"id_alat":"3","jumlah":"2","harga_beli":"500000","kondisi_sekarang":"baik","nama_alat":"router"}]
+DEBUG - 2026-04-02 07:38:35 --> calculateDamageFines - alat_conditions: {"3":{"baik":1,"rusak_ringan":1,"rusak_berat":0,"hilang":0},"1":{"baik":1,"rusak_ringan":1,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-02 07:38:35 --> [calculateDamageFines] Alat ID 1 (printer): Baik: 1, Rusak Ringan: 1, Rusak Berat: 0, Hilang: 0, Harga 4000000, Total Denda 2000000
+INFO - 2026-04-02 07:38:35 --> [calculateDamageFines] Alat ID 3 (router): Baik: 1, Rusak Ringan: 1, Rusak Berat: 0, Hilang: 0, Harga 500000, Total Denda 250000
+INFO - 2026-04-02 07:38:35 --> [processReturn] Alat ID 3 (router) dikembalikan dengan distribusi: baik 1, rusak ringan 1, rusak berat 0, hilang 0
+INFO - 2026-04-02 07:38:35 --> [processReturn] Alat ID 1 (printer) dikembalikan dengan distribusi: baik 1, rusak ringan 1, rusak berat 0, hilang 0
+DEBUG - 2026-04-02 07:38:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:39:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 07:39:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+WARNING - 2026-04-02 07:39:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 07:39:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:39:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:39:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 07:39:48 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+WARNING - 2026-04-02 07:39:48 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 07:39:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:39:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:39:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:39:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:39:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:40:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:40:05 --> calculateDamageFines - detail_alat: [{"id_alat":"1","jumlah":"1","harga_beli":"4000000","kondisi_sekarang":"baik","nama_alat":"printer"}]
+DEBUG - 2026-04-02 07:40:05 --> calculateDamageFines - alat_conditions: {"1":{"baik":0,"rusak_ringan":1,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-02 07:40:05 --> [calculateDamageFines] Alat ID 1 (printer): Baik: 0, Rusak Ringan: 1, Rusak Berat: 0, Hilang: 0, Harga 4000000, Total Denda 2000000
+DEBUG - 2026-04-02 07:40:05 --> calculateDamageFines - detail_alat: [{"id_alat":"1","jumlah":"1","harga_beli":"4000000","kondisi_sekarang":"baik","nama_alat":"printer"}]
+DEBUG - 2026-04-02 07:40:05 --> calculateDamageFines - alat_conditions: {"1":{"baik":0,"rusak_ringan":1,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-02 07:40:05 --> [calculateDamageFines] Alat ID 1 (printer): Baik: 0, Rusak Ringan: 1, Rusak Berat: 0, Hilang: 0, Harga 4000000, Total Denda 2000000
+INFO - 2026-04-02 07:40:05 --> [processReturn] Alat ID 1 (printer) dikembalikan dengan distribusi: baik 0, rusak ringan 1, rusak berat 0, hilang 0
+DEBUG - 2026-04-02 07:40:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:40:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 07:40:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:44:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:47:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:47:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:48:09 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+WARNING - 2026-04-02 19:48:09 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:48:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:48:38 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+WARNING - 2026-04-02 19:48:38 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:48:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:48:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:49:30 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+WARNING - 2026-04-02 19:49:30 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:49:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-02 19:49:39 --> mysqli_sql_exception: Unknown column 'kondisi_kembali' in 'field list' in C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp 8.2 UKK\htdocs\peminjaman alat\app\Models\Peminjam\History_model.php(367): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2 UKK\htdocs\peminjaman alat\app\Controllers\Peminjam\History.php(150): App\Models\Peminjam\History_model->ajukanPengembalian('7', '3')
+#6 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('7')
+#7 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2 UKK\htdocs\peminjaman alat\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\rewrite.php(44): require_once('C:\\xampp 8.2 UK...')
+#13 {main}
+ERROR - 2026-04-02 19:49:39 --> mysqli_sql_exception: Table 'db_ukk.activity_logs' doesn't exist in C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp 8.2 UKK\htdocs\peminjaman alat\app\Models\Peminjam\History_model.php(379): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2 UKK\htdocs\peminjaman alat\app\Controllers\Peminjam\History.php(150): App\Models\Peminjam\History_model->ajukanPengembalian('7', '3')
+#6 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('7')
+#7 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2 UKK\htdocs\peminjaman alat\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2 UKK\htdocs\peminjaman alat\system\rewrite.php(44): require_once('C:\\xampp 8.2 UK...')
+#13 {main}
+DEBUG - 2026-04-02 19:49:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:49:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:50:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:50:10 --> calculateDamageFines - detail_alat: [{"id_alat":"1","jumlah":"1","harga_beli":"4000000","kondisi_sekarang":"baik","nama_alat":"printer"},{"id_alat":"2","jumlah":"1","harga_beli":"6000000","kondisi_sekarang":"baik","nama_alat":"Laptop"}]
+DEBUG - 2026-04-02 19:50:10 --> calculateDamageFines - alat_conditions: {"2":{"baik":0,"rusak_ringan":0,"rusak_berat":1,"hilang":0},"1":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-02 19:50:10 --> [calculateDamageFines] Alat ID 1 (printer): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 4000000, Total Denda 0
+INFO - 2026-04-02 19:50:10 --> [calculateDamageFines] Alat ID 2 (Laptop): Baik: 0, Rusak Ringan: 0, Rusak Berat: 1, Hilang: 0, Harga 6000000, Total Denda 4800000
+DEBUG - 2026-04-02 19:50:10 --> calculateDamageFines - detail_alat: [{"id_alat":"1","jumlah":"1","harga_beli":"4000000","kondisi_sekarang":"baik","nama_alat":"printer"},{"id_alat":"2","jumlah":"1","harga_beli":"6000000","kondisi_sekarang":"baik","nama_alat":"Laptop"}]
+DEBUG - 2026-04-02 19:50:10 --> calculateDamageFines - alat_conditions: {"2":{"baik":0,"rusak_ringan":0,"rusak_berat":1,"hilang":0},"1":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-02 19:50:10 --> [calculateDamageFines] Alat ID 1 (printer): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 4000000, Total Denda 0
+INFO - 2026-04-02 19:50:10 --> [calculateDamageFines] Alat ID 2 (Laptop): Baik: 0, Rusak Ringan: 0, Rusak Berat: 1, Hilang: 0, Harga 6000000, Total Denda 4800000
+INFO - 2026-04-02 19:50:10 --> [processReturn] Alat ID 2 (Laptop) dikembalikan dengan distribusi: baik 0, rusak ringan 0, rusak berat 1, hilang 0
+INFO - 2026-04-02 19:50:10 --> [processReturn] Alat ID 1 (printer) dikembalikan dengan distribusi: baik 1, rusak ringan 0, rusak berat 0, hilang 0
+DEBUG - 2026-04-02 19:50:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:50:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:50:25 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+WARNING - 2026-04-02 19:50:25 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:50:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:50:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:50:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+WARNING - 2026-04-02 19:50:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:50:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:50:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:50:41 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\dashboard_view.php on line 718.
+ 1 APPPATH\Views\Admin\dashboard_view.php(718): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:50:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:50:58 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 746.
+ 1 APPPATH\Views\Admin\users_view.php(746): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:50:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:51:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:51:03 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:51:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:51:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:52:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:52:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:53:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:53:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:53:07 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:53:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:53:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:53:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:53:33 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:53:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:53:36 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:53:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:53:41 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 746.
+ 1 APPPATH\Views\Admin\users_view.php(746): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:53:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:53:59 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:54:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:54:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:54:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:54:32 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:54:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:54:42 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:55:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:55:06 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:55:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:56:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:56:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:56:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:56:27 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:59:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 19:59:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:59:52 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 746.
+ 1 APPPATH\Views\Admin\users_view.php(746): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 19:59:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 19:59:55 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:00:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:00:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:00:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:00:23 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 746.
+ 1 APPPATH\Views\Admin\users_view.php(746): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:00:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:00:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:00:51 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:01:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:01:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:01:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:01:34 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_create_view.php on line 747.
+ 1 APPPATH\Views\Admin\users_create_view.php(747): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_create_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_create_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(51): view('admin/users_create_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:02:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:02:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:02:01 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 746.
+ 1 APPPATH\Views\Admin\users_view.php(746): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:02:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:03:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:04:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:04:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:04:22 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 746.
+ 1 APPPATH\Views\Admin\users_view.php(746): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:04:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:04:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:04:27 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_edit_view.php on line 954.
+ 1 APPPATH\Views\Admin\users_edit_view.php(954): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(137): view('admin/users_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->edit('6')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:04:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:04:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:04:36 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 746.
+ 1 APPPATH\Views\Admin\users_view.php(746): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:05:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:05:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:05:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:05:48 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 746.
+ 1 APPPATH\Views\Admin\users_view.php(746): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:05:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:06:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-02 20:06:24 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-02 20:06:24 --> Jumlah data ditemukan: 7
+INFO - 2026-04-02 20:06:24 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-02 20:06:24 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:06:24 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-02 20:06:24 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:06:24 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-02 20:06:24 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:06:24 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-02 20:06:24 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:06:24 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-02 20:06:24 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:06:24 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-02 20:06:24 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:06:24 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-02 20:06:24 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:06:24 --> Total peminjaman ditemukan: 7
+INFO - 2026-04-02 20:06:24 --> Sample data: Array
+(
+    [id_peminjaman] => 7
+    [id_user] => 3
+    [tanggal_pinjam] => 2026-04-02
+    [tanggal_kembali] => 2026-04-09
+    [keterangan] => 
+    [status] => selesai
+    [created_at] => 2026-04-02 19:48:36
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 11
+                    [id_peminjaman] => 7
+                    [id_alat] => 2
+                    [jumlah] => 1
+                    [nama_alat] => Laptop
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 2
+                )
+
+            [1] => Array
+                (
+                    [id_detail] => 12
+                    [id_peminjaman] => 7
+                    [id_alat] => 1
+                    [jumlah] => 1
+                    [nama_alat] => printer
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 4
+                )
+
+        )
+
+    [total_items] => 2
+    [total_jumlah] => 2
+    [nama_alat] => 2 item dari 2 alat
+    [nama_kategori] => Beragam
+)
+
+DEBUG - 2026-04-02 20:06:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:07:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:08:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:08:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:09:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:09:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:10:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:10:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:10:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:11:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:11:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:11:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:11:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:11:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:12:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:12:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:12:42 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\tools_repair_view.php on line 423.
+ 1 APPPATH\Views\Admin\tools_repair_view.php(423): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\tools_repair_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_repair_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(293): view('admin/tools_repair_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->repairIndex()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:12:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:12:46 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\tools_repair_view.php on line 423.
+ 1 APPPATH\Views\Admin\tools_repair_view.php(423): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\tools_repair_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_repair_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(293): view('admin/tools_repair_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->repairIndex()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:12:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:13:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:13:00 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\tools_repair_view.php on line 423.
+ 1 APPPATH\Views\Admin\tools_repair_view.php(423): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\tools_repair_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/tools_repair_view', [], true)
+ 5 APPPATH\Controllers\Admin\Tools.php(293): view('admin/tools_repair_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->repairIndex()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:13:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:13:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-02 20:13:21 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-02 20:13:21 --> Jumlah data ditemukan: 7
+INFO - 2026-04-02 20:13:21 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-02 20:13:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:13:21 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-02 20:13:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:13:21 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-02 20:13:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:13:21 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-02 20:13:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:13:21 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-02 20:13:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:13:21 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-02 20:13:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:13:21 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-02 20:13:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-02 20:13:21 --> Total peminjaman ditemukan: 7
+INFO - 2026-04-02 20:13:21 --> Sample data: Array
+(
+    [id_peminjaman] => 7
+    [id_user] => 3
+    [tanggal_pinjam] => 2026-04-02
+    [tanggal_kembali] => 2026-04-09
+    [keterangan] => 
+    [status] => selesai
+    [created_at] => 2026-04-02 19:48:36
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 11
+                    [id_peminjaman] => 7
+                    [id_alat] => 2
+                    [jumlah] => 1
+                    [nama_alat] => Laptop
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 3
+                )
+
+            [1] => Array
+                (
+                    [id_detail] => 12
+                    [id_peminjaman] => 7
+                    [id_alat] => 1
+                    [jumlah] => 1
+                    [nama_alat] => printer
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 4
+                )
+
+        )
+
+    [total_items] => 2
+    [total_jumlah] => 2
+    [nama_alat] => 2 item dari 2 alat
+    [nama_kategori] => Beragam
+)
+
+DEBUG - 2026-04-02 20:13:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:13:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:14:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:15:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:15:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:16:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:17:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:17:04 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\returns_view.php on line 1248.
+ 1 APPPATH\Views\Admin\returns_view.php(1248): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(42): view('admin/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:17:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-02 20:17:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/payment_receipt.php"
+[Method: GET, Route: admin/returns/printPaymentReceipt/3]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/payment_receipt.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/payment_receipt', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(1032): view('admin/payment_receipt', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->printPaymentReceipt('3')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:17:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:17:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-02 20:17:28 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/return_print_receipt.php"
+[Method: GET, Route: admin/returns/printReceipt/3]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/return_print_receipt.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/return_print_receipt', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(873): view('admin/return_print_receipt', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->printReceipt('3')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:18:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-02 20:18:19 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/return_print_receipt.php"
+[Method: GET, Route: admin/returns/printReceipt/3]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/return_print_receipt.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/return_print_receipt', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(873): view('admin/return_print_receipt', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->printReceipt('3')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:18:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:19:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:19:18 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\returns_view.php on line 1248.
+ 1 APPPATH\Views\Admin\returns_view.php(1248): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(42): view('admin/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:19:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:19:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:19:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-02 20:19:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/payment_receipt.php"
+[Method: GET, Route: admin/returns/printPaymentReceipt/3]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/payment_receipt.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/payment_receipt', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(1032): view('admin/payment_receipt', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->printPaymentReceipt('3')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:19:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-02 20:19:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/payment_receipt.php"
+[Method: GET, Route: admin/returns/printPaymentReceipt/3]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/payment_receipt.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/payment_receipt', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(1032): view('admin/payment_receipt', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->printPaymentReceipt('3')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:20:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:20:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:20:47 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\returns_view.php on line 1248.
+ 1 APPPATH\Views\Admin\returns_view.php(1248): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(42): view('admin/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:20:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:20:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:20:54 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\payment_view.php on line 681.
+ 1 APPPATH\Views\Admin\payment_view.php(681): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\payment_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/payment_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(934): view('admin/payment_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->pay('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:21:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:21:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:21:11 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\returns_view.php on line 1248.
+ 1 APPPATH\Views\Admin\returns_view.php(1248): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(42): view('admin/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:21:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:21:20 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\payment_view.php on line 681.
+ 1 APPPATH\Views\Admin\payment_view.php(681): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\payment_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/payment_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(934): view('admin/payment_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->pay('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:21:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:21:24 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\returns_view.php on line 1248.
+ 1 APPPATH\Views\Admin\returns_view.php(1248): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(42): view('admin/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:21:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:21:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:21:35 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\activities_view.php on line 853.
+ 1 APPPATH\Views\Admin\activities_view.php(853): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(65): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:22:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:23:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:23:15 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\activities_view.php on line 853.
+ 1 APPPATH\Views\Admin\activities_view.php(853): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(65): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:23:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:23:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-02 20:23:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/laporan_view.php"
+[Method: GET, Route: admin/laporan]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/laporan_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/laporan_view', [], true)
+ 3 APPPATH\Controllers\Admin\Laporan.php(70): view('admin/laporan_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Laporan->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Laporan))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:24:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:25:05 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\laporan_view.php on line 788.
+ 1 APPPATH\Views\Admin\laporan_view.php(788): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\laporan_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/laporan_view', [], true)
+ 5 APPPATH\Controllers\Admin\Laporan.php(70): view('admin/laporan_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Laporan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:25:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:25:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:25:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:25:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:25:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:26:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:27:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:28:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:28:23 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\laporan_view.php on line 788.
+ 1 APPPATH\Views\Admin\laporan_view.php(788): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Admin\\laporan_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/laporan_view', [], true)
+ 5 APPPATH\Controllers\Admin\Laporan.php(70): view('admin/laporan_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Laporan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:28:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:28:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:28:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:28:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:28:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:28:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:28:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:29:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:29:16 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1090.
+ 1 APPPATH\Views\Petugas\returns_view.php(1090): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(57): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:29:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:29:21 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\reports_view.php on line 761.
+ 1 APPPATH\Views\Petugas\reports_view.php(761): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/reports_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Reports.php(53): view('petugas/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+CRITICAL - 2026-04-02 20:29:21 --> ErrorException: Undefined variable $current_year
+[Method: GET, Route: petugas/reports]
+in APPPATH\Views\Petugas\reports_view.php on line 1037.
+ 1 APPPATH\Views\Petugas\reports_view.php(1037): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $current_year', 'C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\reports_view.php', 1037)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/reports_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Reports.php(53): view('petugas/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:29:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:29:59 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\reports_view.php on line 761.
+ 1 APPPATH\Views\Petugas\reports_view.php(761): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/reports_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Reports.php(53): view('petugas/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+CRITICAL - 2026-04-02 20:29:59 --> ErrorException: Undefined variable $current_year
+[Method: GET, Route: petugas/reports]
+in APPPATH\Views\Petugas\reports_view.php on line 1037.
+ 1 APPPATH\Views\Petugas\reports_view.php(1037): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $current_year', 'C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\reports_view.php', 1037)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/reports_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Reports.php(53): view('petugas/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:30:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:30:44 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1090.
+ 1 APPPATH\Views\Petugas\returns_view.php(1090): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(57): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:30:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:30:45 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\reports_view.php on line 761.
+ 1 APPPATH\Views\Petugas\reports_view.php(761): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/reports_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Reports.php(41): view('petugas/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:30:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:30:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:30:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-02 20:30:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-02 20:30:53 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1090.
+ 1 APPPATH\Views\Petugas\returns_view.php(1090): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(57): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2 UKK\\htdocs\\peminjaman alat\\public\\index.php')
+DEBUG - 2026-04-02 20:30:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

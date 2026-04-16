@@ -1,0 +1,275 @@
+ERROR - 2026-02-05 10:09:23 --> mysqli_sql_exception: Unknown column 'id_alat' in 'where clause' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\system\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('6')
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+CRITICAL - 2026-02-05 10:09:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_alat' in 'where clause'
+[Method: GET, Route: admin/tools/delete/6]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = :id_alat:
+AND `status` IN :status:', [...], false)
+ 2 SYSTEMPATH\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('6')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-05 10:09:23 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_alat' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'6\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'6\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = :id_alat:
+AND `status` IN :status:', [...], false)
+ 4 SYSTEMPATH\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 5 APPPATH\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('6')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-05 10:09:23 --> [Caused by] mysqli_sql_exception: Unknown column 'id_alat' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'6\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'6\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'6\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = :id_alat:
+AND `status` IN :status:', [...], false)
+ 5 SYSTEMPATH\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 6 APPPATH\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('6')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-05 10:09:34 --> mysqli_sql_exception: Unknown column 'id_alat' in 'where clause' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\system\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('5')
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+CRITICAL - 2026-02-05 10:09:34 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_alat' in 'where clause'
+[Method: GET, Route: admin/tools/delete/5]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = :id_alat:
+AND `status` IN :status:', [...], false)
+ 2 SYSTEMPATH\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('5')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-05 10:09:34 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_alat' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'5\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'5\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = :id_alat:
+AND `status` IN :status:', [...], false)
+ 4 SYSTEMPATH\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 5 APPPATH\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('5')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-05 10:09:34 --> [Caused by] mysqli_sql_exception: Unknown column 'id_alat' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'5\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'5\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'5\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = :id_alat:
+AND `status` IN :status:', [...], false)
+ 5 SYSTEMPATH\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 6 APPPATH\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('5')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-05 10:11:11 --> mysqli_sql_exception: Unknown column 'id_alat' in 'where clause' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\system\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('4')
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+CRITICAL - 2026-02-05 10:11:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_alat' in 'where clause'
+[Method: GET, Route: admin/tools/delete/4]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = :id_alat:
+AND `status` IN :status:', [...], false)
+ 2 SYSTEMPATH\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('4')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-05 10:11:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_alat' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'4\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'4\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = :id_alat:
+AND `status` IN :status:', [...], false)
+ 4 SYSTEMPATH\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 5 APPPATH\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-05 10:11:11 --> [Caused by] mysqli_sql_exception: Unknown column 'id_alat' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'4\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'4\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = \'4\'
+AND `status` IN (\'menunggu\',\'disetujui\',\'dipinjam\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `peminjaman`
+WHERE `id_alat` = :id_alat:
+AND `status` IN :status:', [...], false)
+ 5 SYSTEMPATH\Model.php(676): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 6 APPPATH\Controllers\Admin\Tools.php(163): CodeIgniter\Model->countAllResults()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Tools->delete('4')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Tools))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-05 18:55:56 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/history_print_view.php"
+[Method: GET, Route: peminjam/riwayat/cetak/20]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/history_print_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/history_print_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\History.php(92): view('Peminjam/history_print_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\History->cetak('20')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-05 19:33:16 --> mysqli_sql_exception: Table 'db_peminjaman_alat.activity_logs' doesn't exist in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Controllers\Petugas\Loans.php(524): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Petugas\Loans.php(126): App\Controllers\Petugas\Loans->logActivity(NULL, 'PROCESS_LOAN', 'Memproses pemin...', '21')
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Petugas\Loans->process('21')
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}

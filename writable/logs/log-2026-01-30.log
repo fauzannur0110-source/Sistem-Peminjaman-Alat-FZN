@@ -1,0 +1,126 @@
+ERROR - 2026-01-30 17:00:05 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp terbaru\htdocs\UKK\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp terbaru\htdocs\UKK\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp terbaru\htdocs\UKK\app\Controllers\Admin\Returns.php(196): CodeIgniter\Model->insert(Array)
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Returns->store()
+#9 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+#10 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#15 {main}
+CRITICAL - 2026-01-30 17:00:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/loans_detail_view.php"
+[Method: GET, Route: admin/loans/detail/3]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/loans_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_detail_view', [], true)
+ 3 APPPATH\Controllers\Admin\Loans.php(199): view('admin/loans_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->detail('3')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-01-30 17:01:25 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp terbaru\htdocs\UKK\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp terbaru\htdocs\UKK\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp terbaru\htdocs\UKK\app\Controllers\Admin\Returns.php(196): CodeIgniter\Model->insert(Array)
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Returns->store()
+#9 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+#10 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#15 {main}
+ERROR - 2026-01-30 17:20:36 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp terbaru\htdocs\UKK\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp terbaru\htdocs\UKK\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp terbaru\htdocs\UKK\app\Controllers\Admin\Returns.php(212): CodeIgniter\Model->insert(Array)
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Returns->store()
+#9 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+#10 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#15 {main}
+ERROR - 2026-01-30 17:21:58 --> Return error: Invalid file: "admin/loans_return_view.php"
+CRITICAL - 2026-01-30 17:39:16 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/returns_edit_view.php"
+[Method: GET, Route: admin/returns/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/returns_edit_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_edit_view', [], true)
+ 3 APPPATH\Controllers\Admin\Returns.php(383): view('admin/returns_edit_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-30 17:47:54 --> ErrorException: Undefined array key "nama_peminjam"
+[Method: GET, Route: admin/returns/edit/1]
+in APPPATH\Views\Admin\returns_edit_view.php on line 683.
+ 1 APPPATH\Views\Admin\returns_edit_view.php(683): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_peminjam"', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_edit_view.php', 683)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(397): view('admin/returns_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-30 17:47:57 --> ErrorException: Undefined array key "nama_peminjam"
+[Method: GET, Route: admin/returns/edit/1]
+in APPPATH\Views\Admin\returns_edit_view.php on line 683.
+ 1 APPPATH\Views\Admin\returns_edit_view.php(683): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_peminjam"', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_edit_view.php', 683)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(397): view('admin/returns_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-30 18:53:56 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 898.
+ 1 APPPATH\Views\Admin\reports_view.php(898): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\reports_view.php', 898)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')

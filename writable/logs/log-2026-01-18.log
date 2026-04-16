@@ -1,0 +1,1018 @@
+ERROR - 2026-01-18 00:13:04 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:13:31 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:14:09 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:14:26 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:14:31 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:14:37 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:14:41 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:23:36 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:24:08 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:24:08 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(54): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(60): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:30:32 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:30:32 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(54): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(60): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:30:52 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:30:52 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(54): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(60): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+CRITICAL - 2026-01-18 00:36:29 --> TypeError: CodeIgniter\Pager\Pager::makeLinks(): Argument #6 ($group) must be of type ?string, array given, called in C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php on line 66
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 108.
+ 1 APPPATH\Models\Log_model.php(66): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default', 0, [...])
+ 2 APPPATH\Controllers\Admin\Activities.php(60): App\Models\Log_model->getLogs(null, null, null, null, null, 15, 1)
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-18 00:40:07 --> TypeError: CodeIgniter\Pager\Pager::makeLinks(): Argument #6 ($group) must be of type ?string, array given, called in C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php on line 66
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 108.
+ 1 APPPATH\Models\Log_model.php(66): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default', 0, [...])
+ 2 APPPATH\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(null, null, null, null, null, 15, 1)
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-18 00:40:08 --> TypeError: CodeIgniter\Pager\Pager::makeLinks(): Argument #6 ($group) must be of type ?string, array given, called in C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php on line 66
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 108.
+ 1 APPPATH\Models\Log_model.php(66): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default', 0, [...])
+ 2 APPPATH\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(null, null, null, null, null, 15, 1)
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-18 00:40:19 --> TypeError: CodeIgniter\Pager\Pager::makeLinks(): Argument #6 ($group) must be of type ?string, array given, called in C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php on line 66
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 108.
+ 1 APPPATH\Models\Log_model.php(66): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default', 0, [...])
+ 2 APPPATH\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(null, null, null, null, null, 15, 1)
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-18 00:40:20 --> TypeError: CodeIgniter\Pager\Pager::makeLinks(): Argument #6 ($group) must be of type ?string, array given, called in C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php on line 66
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 108.
+ 1 APPPATH\Models\Log_model.php(66): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default', 0, [...])
+ 2 APPPATH\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(null, null, null, null, null, 15, 1)
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-18 00:40:21 --> TypeError: CodeIgniter\Pager\Pager::makeLinks(): Argument #6 ($group) must be of type ?string, array given, called in C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php on line 66
+[Method: GET, Route: admin/activities]
+in SYSTEMPATH\Pager\Pager.php on line 108.
+ 1 APPPATH\Models\Log_model.php(66): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default', 0, [...])
+ 2 APPPATH\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(null, null, null, null, null, 15, 1)
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-18 00:40:30 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:40:30 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(54): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:40:34 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:40:34 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(54): CodeIgniter\Pager\Pager->makeLinks(1, 15, 0, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs('', '', '', '', 'login', 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:40:37 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:40:37 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(54): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:40:46 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:40:46 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(54): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:40:51 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:40:51 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(54): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:47:10 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:47:10 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(79): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:47:35 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:47:35 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:47:38 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:47:38 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:55:10 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:55:10 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:55:14 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:55:14 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:55:21 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:55:21 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:55:25 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:55:25 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:55:31 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:55:31 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:55:54 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:55:54 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:56:14 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:56:14 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 30, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:56:39 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:56:39 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:56:55 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:56:55 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:57:00 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:57:00 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 00:58:53 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 00:58:53 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(96): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:07:30 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:07:30 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(98): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:12:31 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:12:31 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(98): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:12:32 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:12:32 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(98): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:12:32 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:12:32 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(98): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:12:32 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:12:32 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(98): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:12:32 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:12:32 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(98): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:12:34 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:12:34 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(98): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:12:40 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:12:40 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 25, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(98): App\Models\Log_model->getLogs('fauzan', NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:12:47 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:12:47 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(53): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(98): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:19:18 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:19:18 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(102): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:19:23 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:19:23 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(102): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:29:48 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:29:48 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(102): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:29:54 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:29:54 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 0, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(102): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, 'pinjam', 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:29:56 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:29:56 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(102): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:29:59 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:29:59 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 23, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(102): App\Models\Log_model->getLogs(NULL, NULL, NULL, '1', NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:30:01 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:30:01 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 23, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(102): App\Models\Log_model->getLogs(NULL, NULL, NULL, '1', NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 01:30:04 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 01:30:04 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(102): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 11:38:58 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 11:38:58 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(102): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 11:47:58 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 11:47:58 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(120): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 11:48:00 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 11:48:00 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(120): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 11:50:17 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 11:50:17 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(120): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 11:50:23 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 11:50:23 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(61): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(120): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:06:58 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:06:58 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:07:05 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:07:05 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 4, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, '4', NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:07:32 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:07:32 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 4, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, '4', NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:07:39 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:07:39 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 4, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, '4', NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:10:37 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:10:37 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:10:41 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:10:41 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:10:49 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:10:49 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:12:32 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:12:32 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:12:39 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:12:39 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 0, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, 'kembali', 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:12:42 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:12:42 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:12:45 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:12:45 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 0, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, 'pinjam', 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:12:54 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:12:54 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 0, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, 'pinjam', 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:12:59 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:12:59 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:13:02 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:13:02 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 23, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, '1', NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-18 12:19:44 --> mysqli_sql_exception: Unknown table 'db_peminjaman_alat.la' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `la`.*, ...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `la`.*, ...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `la`.*, ...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `la`.*, ...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(138): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-18 12:19:44 --> === ERROR IN ACTIVITIES CONTROLLER ===
+ERROR - 2026-01-18 12:19:44 --> Message: Unknown table 'db_peminjaman_alat.la'
+ERROR - 2026-01-18 12:19:44 --> File: C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php
+ERROR - 2026-01-18 12:19:44 --> Line: 692
+ERROR - 2026-01-18 12:19:49 --> mysqli_sql_exception: Unknown table 'db_peminjaman_alat.la' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `la`.*, ...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `la`.*, ...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `la`.*, ...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `la`.*, ...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(138): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-18 12:19:49 --> === ERROR IN ACTIVITIES CONTROLLER ===
+ERROR - 2026-01-18 12:19:49 --> Message: Unknown table 'db_peminjaman_alat.la'
+ERROR - 2026-01-18 12:19:49 --> File: C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php
+ERROR - 2026-01-18 12:19:49 --> Line: 692
+ERROR - 2026-01-18 12:21:02 --> mysqli_sql_exception: Unknown table 'db_peminjaman_alat.la' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `la`.*, ...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `la`.*, ...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `la`.*, ...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `la`.*, ...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(138): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-18 12:21:02 --> === ERROR IN ACTIVITIES CONTROLLER ===
+ERROR - 2026-01-18 12:21:02 --> Message: Unknown table 'db_peminjaman_alat.la'
+ERROR - 2026-01-18 12:21:02 --> File: C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php
+ERROR - 2026-01-18 12:21:02 --> Line: 692
+ERROR - 2026-01-18 12:31:38 --> mysqli_sql_exception: Unknown table 'db_peminjaman_alat.la' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `la`.*, ...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `la`.*, ...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `la`.*, ...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `la`.*, ...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(138): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-18 12:31:38 --> === ERROR IN ACTIVITIES CONTROLLER ===
+ERROR - 2026-01-18 12:31:38 --> Message: Unknown table 'db_peminjaman_alat.la'
+ERROR - 2026-01-18 12:31:38 --> File: C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php
+ERROR - 2026-01-18 12:31:38 --> Line: 692
+ERROR - 2026-01-18 12:31:58 --> mysqli_sql_exception: Unknown table 'db_peminjaman_alat.la' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `la`.*, ...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `la`.*, ...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `la`.*, ...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `la`.*, ...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(138): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-18 12:31:58 --> === ERROR IN ACTIVITIES CONTROLLER ===
+ERROR - 2026-01-18 12:31:58 --> Message: Unknown table 'db_peminjaman_alat.la'
+ERROR - 2026-01-18 12:31:58 --> File: C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php
+ERROR - 2026-01-18 12:31:58 --> Line: 692
+ERROR - 2026-01-18 12:32:04 --> mysqli_sql_exception: Unknown table 'db_peminjaman_alat.la' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `la`.*, ...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `la`.*, ...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `la`.*, ...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `la`.*, ...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(138): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-18 12:32:04 --> === ERROR IN ACTIVITIES CONTROLLER ===
+ERROR - 2026-01-18 12:32:04 --> Message: Unknown table 'db_peminjaman_alat.la'
+ERROR - 2026-01-18 12:32:04 --> File: C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php
+ERROR - 2026-01-18 12:32:04 --> Line: 692
+ERROR - 2026-01-18 12:32:12 --> mysqli_sql_exception: Unknown table 'db_peminjaman_alat.la' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `la`.*, ...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `la`.*, ...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `la`.*, ...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `la`.*, ...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(138): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-18 12:32:12 --> === ERROR IN ACTIVITIES CONTROLLER ===
+ERROR - 2026-01-18 12:32:12 --> Message: Unknown table 'db_peminjaman_alat.la'
+ERROR - 2026-01-18 12:32:12 --> File: C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php
+ERROR - 2026-01-18 12:32:12 --> Line: 692
+ERROR - 2026-01-18 12:32:19 --> mysqli_sql_exception: Unknown table 'db_peminjaman_alat.la' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `la`.*, ...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `la`.*, ...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `la`.*, ...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `la`.*, ...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(138): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-18 12:32:19 --> === ERROR IN ACTIVITIES CONTROLLER ===
+ERROR - 2026-01-18 12:32:19 --> Message: Unknown table 'db_peminjaman_alat.la'
+ERROR - 2026-01-18 12:32:19 --> File: C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php
+ERROR - 2026-01-18 12:32:19 --> Line: 692
+ERROR - 2026-01-18 12:32:25 --> mysqli_sql_exception: Unknown table 'db_peminjaman_alat.la' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `la`.*, ...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `la`.*, ...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `la`.*, ...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `la`.*, ...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(138): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-18 12:32:25 --> === ERROR IN ACTIVITIES CONTROLLER ===
+ERROR - 2026-01-18 12:32:25 --> Message: Unknown table 'db_peminjaman_alat.la'
+ERROR - 2026-01-18 12:32:25 --> File: C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php
+ERROR - 2026-01-18 12:32:25 --> Line: 692
+ERROR - 2026-01-18 12:32:32 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-18 12:32:32 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 31, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}

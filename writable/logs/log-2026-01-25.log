@@ -1,0 +1,44 @@
+CRITICAL - 2026-01-25 06:55:13 --> ErrorException: Undefined variable $role
+[Method: GET, Route: admin/loans/edit/7]
+in APPPATH\Views\Admin\loans_edit_view.php on line 880.
+ 1 APPPATH\Views\Admin\loans_edit_view.php(880): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $role', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\loans_edit_view.php', 880)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\loans_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(323): view('admin/loans_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('7')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-25 07:05:12 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 892.
+ 1 APPPATH\Views\Admin\reports_view.php(892): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php', 892)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-25 18:15:33 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/loans_detail_view.php"
+[Method: GET, Route: admin/loans/detail/4]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/loans_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_detail_view', [], true)
+ 3 APPPATH\Controllers\Admin\Loans.php(205): view('admin/loans_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->detail('4')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-25 18:46:13 --> Return error: Invalid file: "admin/loans_return_view.php"

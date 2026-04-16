@@ -1,0 +1,1187 @@
+DEBUG - 2026-02-22 19:05:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:05:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:05:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:05:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:05:41 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+WARNING - 2026-02-22 19:05:41 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:05:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:05:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:06:14 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+WARNING - 2026-02-22 19:06:14 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:06:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:06:35 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+WARNING - 2026-02-22 19:06:35 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:06:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:06:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:06:45 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\dashboard_view.php on line 851.
+ 1 APPPATH\Views\Admin\dashboard_view.php(851): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Admin\Home.php(36): view('admin/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:06:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:06:50 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 943.
+ 1 APPPATH\Views\Admin\users_view.php(943): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:06:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:06:53 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\peminjam_view.php on line 1075.
+ 1 APPPATH\Views\Admin\peminjam_view.php(1075): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\peminjam_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/peminjam_view', [], true)
+ 5 APPPATH\Controllers\Admin\Peminjam.php(44): view('admin/peminjam_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:06:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-22 19:06:57 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-02-22 19:06:57 --> Jumlah data ditemukan: 9
+INFO - 2026-02-22 19:06:57 --> Data peminjaman ID 9: User ID = 8
+INFO - 2026-02-22 19:06:57 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:06:57 --> Data peminjaman ID 8: User ID = 8
+INFO - 2026-02-22 19:06:57 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:06:57 --> Data peminjaman ID 7: User ID = 8
+INFO - 2026-02-22 19:06:57 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:06:57 --> Data peminjaman ID 6: User ID = 8
+INFO - 2026-02-22 19:06:57 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:06:57 --> Data peminjaman ID 5: User ID = 8
+INFO - 2026-02-22 19:06:57 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:06:57 --> Data peminjaman ID 4: User ID = 8
+INFO - 2026-02-22 19:06:57 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:06:57 --> Data peminjaman ID 3: User ID = 8
+INFO - 2026-02-22 19:06:57 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:06:57 --> Data peminjaman ID 2: User ID = 8
+INFO - 2026-02-22 19:06:57 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:06:57 --> Data peminjaman ID 1: User ID = 8
+INFO - 2026-02-22 19:06:57 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:06:57 --> Total peminjaman ditemukan: 9
+INFO - 2026-02-22 19:06:57 --> Sample data: Array
+(
+    [id_peminjaman] => 9
+    [id_user] => 8
+    [tanggal_pinjam] => 2026-02-22
+    [tanggal_kembali] => 2026-03-01
+    [keterangan] => 
+    [status] => menunggu
+    [created_at] => 2026-02-22 19:06:31
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 14
+                    [id_peminjaman] => 9
+                    [id_alat] => 4
+                    [jumlah] => 1
+                    [nama_alat] => keyboard
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 4
+                )
+
+            [1] => Array
+                (
+                    [id_detail] => 15
+                    [id_peminjaman] => 9
+                    [id_alat] => 3
+                    [jumlah] => 1
+                    [nama_alat] => Laptop
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 11
+                )
+
+        )
+
+    [total_items] => 2
+    [total_jumlah] => 2
+    [nama_alat] => 2 item dari 2 alat
+    [nama_kategori] => Beragam
+)
+
+WARNING - 2026-02-22 19:06:57 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\loans_view.php on line 956.
+ 1 APPPATH\Views\Admin\loans_view.php(956): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(59): view('admin/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:07:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:07:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-22 19:07:03 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-02-22 19:07:03 --> Jumlah data ditemukan: 9
+INFO - 2026-02-22 19:07:03 --> Data peminjaman ID 9: User ID = 8
+INFO - 2026-02-22 19:07:03 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:03 --> Data peminjaman ID 8: User ID = 8
+INFO - 2026-02-22 19:07:03 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:03 --> Data peminjaman ID 7: User ID = 8
+INFO - 2026-02-22 19:07:03 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:03 --> Data peminjaman ID 6: User ID = 8
+INFO - 2026-02-22 19:07:03 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:03 --> Data peminjaman ID 5: User ID = 8
+INFO - 2026-02-22 19:07:03 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:03 --> Data peminjaman ID 4: User ID = 8
+INFO - 2026-02-22 19:07:03 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:03 --> Data peminjaman ID 3: User ID = 8
+INFO - 2026-02-22 19:07:03 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:03 --> Data peminjaman ID 2: User ID = 8
+INFO - 2026-02-22 19:07:03 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:03 --> Data peminjaman ID 1: User ID = 8
+INFO - 2026-02-22 19:07:03 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:03 --> Total peminjaman ditemukan: 9
+INFO - 2026-02-22 19:07:03 --> Sample data: Array
+(
+    [id_peminjaman] => 9
+    [id_user] => 8
+    [tanggal_pinjam] => 2026-02-22
+    [tanggal_kembali] => 2026-03-01
+    [keterangan] => 
+    [status] => disetujui
+    [created_at] => 2026-02-22 19:06:31
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 14
+                    [id_peminjaman] => 9
+                    [id_alat] => 4
+                    [jumlah] => 1
+                    [nama_alat] => keyboard
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 3
+                )
+
+            [1] => Array
+                (
+                    [id_detail] => 15
+                    [id_peminjaman] => 9
+                    [id_alat] => 3
+                    [jumlah] => 1
+                    [nama_alat] => Laptop
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 10
+                )
+
+        )
+
+    [total_items] => 2
+    [total_jumlah] => 2
+    [nama_alat] => 2 item dari 2 alat
+    [nama_kategori] => Beragam
+)
+
+WARNING - 2026-02-22 19:07:03 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\loans_view.php on line 956.
+ 1 APPPATH\Views\Admin\loans_view.php(956): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(59): view('admin/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:07:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:07:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:07:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-22 19:07:08 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-02-22 19:07:08 --> Jumlah data ditemukan: 9
+INFO - 2026-02-22 19:07:08 --> Data peminjaman ID 9: User ID = 8
+INFO - 2026-02-22 19:07:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:08 --> Data peminjaman ID 8: User ID = 8
+INFO - 2026-02-22 19:07:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:08 --> Data peminjaman ID 7: User ID = 8
+INFO - 2026-02-22 19:07:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:08 --> Data peminjaman ID 6: User ID = 8
+INFO - 2026-02-22 19:07:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:08 --> Data peminjaman ID 5: User ID = 8
+INFO - 2026-02-22 19:07:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:08 --> Data peminjaman ID 4: User ID = 8
+INFO - 2026-02-22 19:07:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:08 --> Data peminjaman ID 3: User ID = 8
+INFO - 2026-02-22 19:07:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:08 --> Data peminjaman ID 2: User ID = 8
+INFO - 2026-02-22 19:07:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:08 --> Data peminjaman ID 1: User ID = 8
+INFO - 2026-02-22 19:07:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:08 --> Total peminjaman ditemukan: 9
+INFO - 2026-02-22 19:07:08 --> Sample data: Array
+(
+    [id_peminjaman] => 9
+    [id_user] => 8
+    [tanggal_pinjam] => 2026-02-22
+    [tanggal_kembali] => 2026-03-01
+    [keterangan] => 
+    [status] => dipinjam
+    [created_at] => 2026-02-22 19:06:31
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 14
+                    [id_peminjaman] => 9
+                    [id_alat] => 4
+                    [jumlah] => 1
+                    [nama_alat] => keyboard
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 3
+                )
+
+            [1] => Array
+                (
+                    [id_detail] => 15
+                    [id_peminjaman] => 9
+                    [id_alat] => 3
+                    [jumlah] => 1
+                    [nama_alat] => Laptop
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 10
+                )
+
+        )
+
+    [total_items] => 2
+    [total_jumlah] => 2
+    [nama_alat] => 2 item dari 2 alat
+    [nama_kategori] => Beragam
+)
+
+WARNING - 2026-02-22 19:07:08 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\loans_view.php on line 956.
+ 1 APPPATH\Views\Admin\loans_view.php(956): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(59): view('admin/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:07:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-22 19:07:11 --> Fetching users with role_id: 3
+INFO - 2026-02-22 19:07:11 --> Query executed: SELECT `u`.*, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `u`.`id_role` = 3
+AND `u`.`status` = 'aktif'
+ORDER BY `u`.`nama` ASC
+INFO - 2026-02-22 19:07:11 --> Number of users found: 2
+INFO - 2026-02-22 19:07:11 --> Edit peminjaman ID: 9
+INFO - 2026-02-22 19:07:11 --> Jumlah detail alat: 2
+DEBUG - 2026-02-22 19:07:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:07:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-22 19:07:31 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-02-22 19:07:31 --> Jumlah data ditemukan: 9
+INFO - 2026-02-22 19:07:31 --> Data peminjaman ID 9: User ID = 8
+INFO - 2026-02-22 19:07:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:31 --> Data peminjaman ID 8: User ID = 8
+INFO - 2026-02-22 19:07:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:31 --> Data peminjaman ID 7: User ID = 8
+INFO - 2026-02-22 19:07:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:31 --> Data peminjaman ID 6: User ID = 8
+INFO - 2026-02-22 19:07:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:31 --> Data peminjaman ID 5: User ID = 8
+INFO - 2026-02-22 19:07:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:31 --> Data peminjaman ID 4: User ID = 8
+INFO - 2026-02-22 19:07:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:31 --> Data peminjaman ID 3: User ID = 8
+INFO - 2026-02-22 19:07:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:31 --> Data peminjaman ID 2: User ID = 8
+INFO - 2026-02-22 19:07:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:31 --> Data peminjaman ID 1: User ID = 8
+INFO - 2026-02-22 19:07:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-02-22 19:07:31 --> Total peminjaman ditemukan: 9
+INFO - 2026-02-22 19:07:31 --> Sample data: Array
+(
+    [id_peminjaman] => 9
+    [id_user] => 8
+    [tanggal_pinjam] => 2026-02-22
+    [tanggal_kembali] => 2026-02-21
+    [keterangan] => 
+    [status] => dipinjam
+    [created_at] => 2026-02-22 19:06:31
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 16
+                    [id_peminjaman] => 9
+                    [id_alat] => 4
+                    [jumlah] => 1
+                    [nama_alat] => keyboard
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 3
+                )
+
+            [1] => Array
+                (
+                    [id_detail] => 17
+                    [id_peminjaman] => 9
+                    [id_alat] => 3
+                    [jumlah] => 1
+                    [nama_alat] => Laptop
+                    [kondisi] => baik
+                    [nama_kategori] => Elektronik
+                    [stok] => 10
+                )
+
+        )
+
+    [total_items] => 2
+    [total_jumlah] => 2
+    [nama_alat] => 2 item dari 2 alat
+    [nama_kategori] => Beragam
+)
+
+WARNING - 2026-02-22 19:07:31 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\loans_view.php on line 956.
+ 1 APPPATH\Views\Admin\loans_view.php(956): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(59): view('admin/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:07:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:07:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:07:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-22 19:07:42 --> mysqli_sql_exception: Unknown column 'kondisi_kembali' in 'field list' in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp new\htdocs\UKK\app\Models\Peminjam\History_model.php(234): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp new\htdocs\UKK\app\Controllers\Peminjam\History.php(160): App\Models\Peminjam\History_model->ajukanPengembalian('9', '8')
+#6 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('9')
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#13 {main}
+ERROR - 2026-02-22 19:07:42 --> mysqli_sql_exception: Table 'peminjaman_alat.activity_logs' doesn't exist in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp new\htdocs\UKK\app\Models\Peminjam\History_model.php(246): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp new\htdocs\UKK\app\Controllers\Peminjam\History.php(160): App\Models\Peminjam\History_model->ajukanPengembalian('9', '8')
+#6 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('9')
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#13 {main}
+DEBUG - 2026-02-22 19:07:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:07:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-22 19:07:49 --> mysqli_sql_exception: Unknown column 'denda_kerusakan' in 'field list' in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(`den...', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`den...')
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`den...')
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`den...', Array, false)
+#4 C:\xampp new\htdocs\UKK\app\Models\Petugas\Dashboard_model.php(98): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp new\htdocs\UKK\app\Controllers\Petugas\Home.php(29): App\Models\Petugas\Dashboard_model->getDashboardStats()
+#6 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Petugas\Home->index()
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#13 {main}
+CRITICAL - 2026-02-22 19:07:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'denda_kerusakan' in 'field list'
+[Method: GET, Route: petugas/home]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE :tanggal_dikembalikan: ESCAPE \'!\'', [...], false)
+ 2 APPPATH\Models\Petugas\Dashboard_model.php(98): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Petugas\Home.php(29): App\Models\Petugas\Dashboard_model->getDashboardStats()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-22 19:07:49 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'denda_kerusakan' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE :tanggal_dikembalikan: ESCAPE \'!\'', [...], false)
+ 4 APPPATH\Models\Petugas\Dashboard_model.php(98): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Petugas\Home.php(29): App\Models\Petugas\Dashboard_model->getDashboardStats()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-22 19:07:49 --> [Caused by] mysqli_sql_exception: Unknown column 'denda_kerusakan' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE :tanggal_dikembalikan: ESCAPE \'!\'', [...], false)
+ 5 APPPATH\Models\Petugas\Dashboard_model.php(98): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Petugas\Home.php(29): App\Models\Petugas\Dashboard_model->getDashboardStats()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:07:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:07:56 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\tools_view.php on line 671.
+ 1 APPPATH\Views\Petugas\tools_view.php(671): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/tools_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Tools.php(47): view('petugas/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:07:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:07:59 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\loans_view.php on line 998.
+ 1 APPPATH\Views\Petugas\loans_view.php(998): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loans_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Loans.php(51): view('petugas/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:08:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:08:03 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1090.
+ 1 APPPATH\Views\Petugas\returns_view.php(1090): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(57): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:08:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:08:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:08:23 --> calculateDamageFines - detail_alat: [{"id_alat":"3","jumlah":"1","harga_beli":"3000000","kondisi_sekarang":"baik","nama_alat":"Laptop"},{"id_alat":"4","jumlah":"1","harga_beli":"200000","kondisi_sekarang":"baik","nama_alat":"keyboard"}]
+DEBUG - 2026-02-22 19:08:23 --> calculateDamageFines - alat_conditions: {"4":"rusak_ringan","3":"rusak_ringan"}
+INFO - 2026-02-22 19:08:23 --> [calculateDamageFines] Alat ID 3 (Laptop): Kondisi rusak_ringan, Harga 3000000, Jumlah 1, Denda 1500000
+INFO - 2026-02-22 19:08:23 --> [calculateDamageFines] Alat ID 4 (keyboard): Kondisi rusak_ringan, Harga 200000, Jumlah 1, Denda 100000
+DEBUG - 2026-02-22 19:08:23 --> calculateDamageFines - detail_alat: [{"id_alat":"3","jumlah":"1","harga_beli":"3000000","kondisi_sekarang":"baik","nama_alat":"Laptop"},{"id_alat":"4","jumlah":"1","harga_beli":"200000","kondisi_sekarang":"baik","nama_alat":"keyboard"}]
+DEBUG - 2026-02-22 19:08:23 --> calculateDamageFines - alat_conditions: {"4":"rusak_ringan","3":"rusak_ringan"}
+INFO - 2026-02-22 19:08:23 --> [calculateDamageFines] Alat ID 3 (Laptop): Kondisi rusak_ringan, Harga 3000000, Jumlah 1, Denda 1500000
+INFO - 2026-02-22 19:08:23 --> [calculateDamageFines] Alat ID 4 (keyboard): Kondisi rusak_ringan, Harga 200000, Jumlah 1, Denda 100000
+INFO - 2026-02-22 19:08:23 --> [processReturn] Alat ID 4 (keyboard) dikembalikan dengan kondisi rusak_ringan, jumlah 1
+INFO - 2026-02-22 19:08:23 --> [processReturn] Alat ID 3 (Laptop) dikembalikan dengan kondisi rusak_ringan, jumlah 1
+DEBUG - 2026-02-22 19:08:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:08:24 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1090.
+ 1 APPPATH\Views\Petugas\returns_view.php(1090): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(57): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:09:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:09:44 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\tools_view.php on line 671.
+ 1 APPPATH\Views\Petugas\tools_view.php(671): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/tools_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Tools.php(47): view('petugas/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:09:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-22 19:09:53 --> mysqli_sql_exception: Unknown column 'denda_kerusakan' in 'field list' in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(`den...', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`den...')
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`den...')
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`den...', Array, false)
+#4 C:\xampp new\htdocs\UKK\app\Models\Petugas\Dashboard_model.php(98): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp new\htdocs\UKK\app\Controllers\Petugas\Home.php(29): App\Models\Petugas\Dashboard_model->getDashboardStats()
+#6 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Petugas\Home->index()
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#13 {main}
+CRITICAL - 2026-02-22 19:09:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'denda_kerusakan' in 'field list'
+[Method: GET, Route: petugas/home]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE :tanggal_dikembalikan: ESCAPE \'!\'', [...], false)
+ 2 APPPATH\Models\Petugas\Dashboard_model.php(98): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Petugas\Home.php(29): App\Models\Petugas\Dashboard_model->getDashboardStats()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-22 19:09:53 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'denda_kerusakan' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE :tanggal_dikembalikan: ESCAPE \'!\'', [...], false)
+ 4 APPPATH\Models\Petugas\Dashboard_model.php(98): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Petugas\Home.php(29): App\Models\Petugas\Dashboard_model->getDashboardStats()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-22 19:09:53 --> [Caused by] mysqli_sql_exception: Unknown column 'denda_kerusakan' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE \'%2026-02%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `denda_kerusakan`
+FROM `pengembalian`
+WHERE `tanggal_dikembalikan` LIKE :tanggal_dikembalikan: ESCAPE \'!\'', [...], false)
+ 5 APPPATH\Models\Petugas\Dashboard_model.php(98): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Petugas\Home.php(29): App\Models\Petugas\Dashboard_model->getDashboardStats()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:15:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:15:08 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\dashboard_view.php on line 768.
+ 1 APPPATH\Views\Petugas\dashboard_view.php(768): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\dashboard_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/dashboard_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Home.php(36): view('petugas/dashboard_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:15:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:15:21 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\tools_view.php on line 671.
+ 1 APPPATH\Views\Petugas\tools_view.php(671): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/tools_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Tools.php(47): view('petugas/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:15:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:15:23 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\loans_view.php on line 998.
+ 1 APPPATH\Views\Petugas\loans_view.php(998): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loans_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Loans.php(51): view('petugas/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:15:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:15:26 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1090.
+ 1 APPPATH\Views\Petugas\returns_view.php(1090): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(57): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:15:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-22 19:15:31 --> mysqli_sql_exception: Unknown column 'denda_kerusakan' in 'field list' in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(`den...', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`den...')
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`den...')
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`den...', Array, false)
+#4 C:\xampp new\htdocs\UKK\app\Models\Petugas\Reports_model.php(129): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp new\htdocs\UKK\app\Models\Petugas\Reports_model.php(29): App\Models\Petugas\Reports_model->getMonthlyDamageFines('2026', '02')
+#6 C:\xampp new\htdocs\UKK\app\Controllers\Petugas\Reports.php(45): App\Models\Petugas\Reports_model->getReportStats('2026', '02', 'monthly')
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+#9 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#14 {main}
+CRITICAL - 2026-02-22 19:15:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'denda_kerusakan' in 'field list'
+[Method: GET, Route: petugas/reports]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = :YEAR(tanggal_dikembalikan):
+AND MONTH(tanggal_dikembalikan) = :MONTH(tanggal_dikembalikan):', [...], false)
+ 2 APPPATH\Models\Petugas\Reports_model.php(129): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Petugas\Reports_model.php(29): App\Models\Petugas\Reports_model->getMonthlyDamageFines('2026', '02')
+ 4 APPPATH\Controllers\Petugas\Reports.php(45): App\Models\Petugas\Reports_model->getReportStats('2026', '02', 'monthly')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-22 19:15:31 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'denda_kerusakan' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = :YEAR(tanggal_dikembalikan):
+AND MONTH(tanggal_dikembalikan) = :MONTH(tanggal_dikembalikan):', [...], false)
+ 4 APPPATH\Models\Petugas\Reports_model.php(129): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Models\Petugas\Reports_model.php(29): App\Models\Petugas\Reports_model->getMonthlyDamageFines('2026', '02')
+ 6 APPPATH\Controllers\Petugas\Reports.php(45): App\Models\Petugas\Reports_model->getReportStats('2026', '02', 'monthly')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-22 19:15:31 --> [Caused by] mysqli_sql_exception: Unknown column 'denda_kerusakan' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = :YEAR(tanggal_dikembalikan):
+AND MONTH(tanggal_dikembalikan) = :MONTH(tanggal_dikembalikan):', [...], false)
+ 5 APPPATH\Models\Petugas\Reports_model.php(129): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\Petugas\Reports_model.php(29): App\Models\Petugas\Reports_model->getMonthlyDamageFines('2026', '02')
+ 7 APPPATH\Controllers\Petugas\Reports.php(45): App\Models\Petugas\Reports_model->getReportStats('2026', '02', 'monthly')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:15:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-22 19:15:37 --> mysqli_sql_exception: Unknown column 'denda_kerusakan' in 'field list' in C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp new\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(`den...', 0)
+#1 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`den...')
+#2 C:\xampp new\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`den...')
+#3 C:\xampp new\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`den...', Array, false)
+#4 C:\xampp new\htdocs\UKK\app\Models\Petugas\Reports_model.php(129): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp new\htdocs\UKK\app\Models\Petugas\Reports_model.php(29): App\Models\Petugas\Reports_model->getMonthlyDamageFines('2026', '02')
+#6 C:\xampp new\htdocs\UKK\app\Controllers\Petugas\Reports.php(45): App\Models\Petugas\Reports_model->getReportStats('2026', '02', 'monthly')
+#7 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+#8 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+#9 C:\xampp new\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp new\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp new\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp new\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp new\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp new\\ht...')
+#14 {main}
+CRITICAL - 2026-02-22 19:15:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'denda_kerusakan' in 'field list'
+[Method: GET, Route: petugas/reports]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = :YEAR(tanggal_dikembalikan):
+AND MONTH(tanggal_dikembalikan) = :MONTH(tanggal_dikembalikan):', [...], false)
+ 2 APPPATH\Models\Petugas\Reports_model.php(129): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Petugas\Reports_model.php(29): App\Models\Petugas\Reports_model->getMonthlyDamageFines('2026', '02')
+ 4 APPPATH\Controllers\Petugas\Reports.php(45): App\Models\Petugas\Reports_model->getReportStats('2026', '02', 'monthly')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-22 19:15:37 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'denda_kerusakan' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = :YEAR(tanggal_dikembalikan):
+AND MONTH(tanggal_dikembalikan) = :MONTH(tanggal_dikembalikan):', [...], false)
+ 4 APPPATH\Models\Petugas\Reports_model.php(129): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Models\Petugas\Reports_model.php(29): App\Models\Petugas\Reports_model->getMonthlyDamageFines('2026', '02')
+ 6 APPPATH\Controllers\Petugas\Reports.php(45): App\Models\Petugas\Reports_model->getReportStats('2026', '02', 'monthly')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-22 19:15:37 --> [Caused by] mysqli_sql_exception: Unknown column 'denda_kerusakan' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = \'2026\'
+AND MONTH(tanggal_dikembalikan) = \'02\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(`denda_kerusakan`) AS `total_denda_kerusakan`
+FROM `pengembalian`
+WHERE YEAR(tanggal_dikembalikan) = :YEAR(tanggal_dikembalikan):
+AND MONTH(tanggal_dikembalikan) = :MONTH(tanggal_dikembalikan):', [...], false)
+ 5 APPPATH\Models\Petugas\Reports_model.php(129): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\Petugas\Reports_model.php(29): App\Models\Petugas\Reports_model->getMonthlyDamageFines('2026', '02')
+ 7 APPPATH\Controllers\Petugas\Reports.php(45): App\Models\Petugas\Reports_model->getReportStats('2026', '02', 'monthly')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:19:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:19:21 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1090.
+ 1 APPPATH\Views\Petugas\returns_view.php(1090): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(57): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:19:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:19:23 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\reports_view.php on line 736.
+ 1 APPPATH\Views\Petugas\reports_view.php(736): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/reports_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Reports.php(53): view('petugas/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:22:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:22:13 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\users_view.php on line 943.
+ 1 APPPATH\Views\Admin\users_view.php(943): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\users_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/users_view', [], true)
+ 5 APPPATH\Controllers\Admin\Users.php(36): view('admin/users_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:22:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-22 19:22:18 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-02-22 19:22:18 --> Jumlah data ditemukan: 0
+WARNING - 2026-02-22 19:22:18 --> Tidak ada data peminjaman ditemukan
+INFO - 2026-02-22 19:22:18 --> Total peminjaman ditemukan: 0
+WARNING - 2026-02-22 19:22:18 --> Tidak ada data peminjaman
+WARNING - 2026-02-22 19:22:18 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\loans_view.php on line 956.
+ 1 APPPATH\Views\Admin\loans_view.php(956): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(59): view('admin/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:22:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-22 19:22:20 --> Fetching users with role_id: 3
+INFO - 2026-02-22 19:22:20 --> Query executed: SELECT `u`.*, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `u`.`id_role` = 3
+AND `u`.`status` = 'aktif'
+ORDER BY `u`.`nama` ASC
+INFO - 2026-02-22 19:22:20 --> Number of users found: 2
+INFO - 2026-02-22 19:22:20 --> Jumlah peminjam ditemukan: 2
+INFO - 2026-02-22 19:22:20 --> Jumlah alat ditemukan: 2
+DEBUG - 2026-02-22 19:22:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-22 19:22:23 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-02-22 19:22:23 --> Jumlah data ditemukan: 0
+WARNING - 2026-02-22 19:22:23 --> Tidak ada data peminjaman ditemukan
+INFO - 2026-02-22 19:22:23 --> Total peminjaman ditemukan: 0
+WARNING - 2026-02-22 19:22:23 --> Tidak ada data peminjaman
+WARNING - 2026-02-22 19:22:23 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\loans_view.php on line 956.
+ 1 APPPATH\Views\Admin\loans_view.php(956): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(59): view('admin/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:22:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:22:25 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\returns_view.php on line 1087.
+ 1 APPPATH\Views\Admin\returns_view.php(1087): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(42): view('admin/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:22:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:22:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:22:37 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\returns_view.php on line 1087.
+ 1 APPPATH\Views\Admin\returns_view.php(1087): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(42): view('admin/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:22:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:22:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:22:51 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\returns_view.php on line 1087.
+ 1 APPPATH\Views\Admin\returns_view.php(1087): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(42): view('admin/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:23:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:23:31 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Admin\activities_view.php on line 837.
+ 1 APPPATH\Views\Admin\activities_view.php(837): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(65): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:23:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:23:37 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1090.
+ 1 APPPATH\Views\Petugas\returns_view.php(1090): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(57): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+WARNING - 2026-02-22 19:23:37 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1689.
+ 1 APPPATH\Views\Petugas\returns_view.php(1689): number_format(null, 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(57): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:23:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:23:40 --> [DEPRECATED] substr(): Passing null to parameter #1 ($string) of type string is deprecated in APPPATH\Views\Petugas\tools_view.php on line 671.
+ 1 APPPATH\Views\Petugas\tools_view.php(671): substr(null, 0, 1)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp new\\htdocs\\UKK\\app\\Views\\Petugas\\tools_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/tools_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Tools.php(47): view('petugas/tools_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Tools->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Tools))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:23:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:23:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:23:59 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+WARNING - 2026-02-22 19:23:59 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:24:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:24:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-22 19:24:17 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+WARNING - 2026-02-22 19:24:17 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp new\\htdocs\\UKK\\public\\index.php')
+DEBUG - 2026-02-22 19:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-22 19:25:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

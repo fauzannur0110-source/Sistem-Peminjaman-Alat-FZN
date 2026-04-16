@@ -1,0 +1,807 @@
+CRITICAL - 2026-02-04 07:01:03 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 07:04:45 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 07:04:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 07:04:50 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 07:04:54 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 07:04:57 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 07:05:04 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 07:05:21 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-04 07:35:58 --> mysqli_sql_exception: Table 'db_peminjaman_alat.activity_logs' doesn't exist in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Controllers\Petugas\Loans.php(524): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Petugas\Loans.php(165): App\Controllers\Petugas\Loans->logActivity('7', 'CANCEL_LOAN', 'Membatalkan pem...', '12')
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Petugas\Loans->cancel('12')
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+CRITICAL - 2026-02-04 08:03:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "petugas/loan_detail_view.php"
+[Method: GET, Route: petugas/loans/detail/12]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('petugas/loan_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loan_detail_view', [], true)
+ 3 APPPATH\Controllers\Petugas\Loans.php(240): view('petugas/loan_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->detail('12')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 08:05:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "petugas/loan_detail_view.php"
+[Method: GET, Route: petugas/loans/detail/12]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('petugas/loan_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loan_detail_view', [], true)
+ 3 APPPATH\Controllers\Petugas\Loans.php(240): view('petugas/loan_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->detail('12')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 08:06:19 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "petugas/loan_detail_view.php"
+[Method: GET, Route: petugas/loans/detail/12]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('petugas/loan_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loan_detail_view', [], true)
+ 3 APPPATH\Controllers\Petugas\Loans.php(240): view('petugas/loan_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->detail('12')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:13:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:13:26 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:13:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:13:28 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:13:29 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:13:30 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:13:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:13:32 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:14:01 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:14:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:14:46 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:14:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:14:54 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:14:55 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:17:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 10:24:10 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: peminjam/dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 941.
+ 1 SYSTEMPATH\Model.php(714): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(920): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Peminjam\Home.php(31): CodeIgniter\Model->__call('getPinjamanAktif', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:36:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat/daftar_alat.php"
+[Method: GET, Route: peminjam/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat/daftar_alat.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat/daftar_alat', [], true)
+ 3 APPPATH\Controllers\Peminjam\Alat.php(59): view('Peminjam/alat/daftar_alat', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Alat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Alat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:37:05 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat/daftar_alat.php"
+[Method: GET, Route: peminjam/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat/daftar_alat.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat/daftar_alat', [], true)
+ 3 APPPATH\Controllers\Peminjam\Alat.php(59): view('Peminjam/alat/daftar_alat', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Alat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Alat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:37:16 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat/daftar_alat.php"
+[Method: GET, Route: peminjam/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat/daftar_alat.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat/daftar_alat', [], true)
+ 3 APPPATH\Controllers\Peminjam\Alat.php(59): view('Peminjam/alat/daftar_alat', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Alat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Alat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:37:20 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat/daftar_alat.php"
+[Method: GET, Route: peminjam/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat/daftar_alat.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat/daftar_alat', [], true)
+ 3 APPPATH\Controllers\Peminjam\Alat.php(59): view('Peminjam/alat/daftar_alat', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Alat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Alat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:37:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat/daftar_alat.php"
+[Method: GET, Route: peminjam/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat/daftar_alat.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat/daftar_alat', [], true)
+ 3 APPPATH\Controllers\Peminjam\Alat.php(59): view('Peminjam/alat/daftar_alat', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Alat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Alat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:38:20 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat/daftar_alat.php"
+[Method: GET, Route: peminjam/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat/daftar_alat.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat/daftar_alat', [], true)
+ 3 APPPATH\Controllers\Peminjam\Alat.php(59): view('Peminjam/alat/daftar_alat', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Alat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Alat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:45:51 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat/daftar_alat.php"
+[Method: GET, Route: peminjam/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat/daftar_alat.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat/daftar_alat', [], true)
+ 3 APPPATH\Controllers\Peminjam\Alat.php(59): view('Peminjam/alat/daftar_alat', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Alat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Alat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:45:53 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/alat/daftar_alat.php"
+[Method: GET, Route: peminjam/alat]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/alat/daftar_alat.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/alat/daftar_alat', [], true)
+ 3 APPPATH\Controllers\Peminjam\Alat.php(59): view('Peminjam/alat/daftar_alat', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Alat->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Alat))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:49:47 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 941.
+ 1 SYSTEMPATH\Model.php(714): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(920): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Peminjam\Home.php(75): CodeIgniter\Model->__call('getPinjamanByUser', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:50:13 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Database\BaseConnection.php on line 941.
+ 1 SYSTEMPATH\Model.php(714): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(920): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Peminjam\Home.php(51): CodeIgniter\Model->__call('getAlatTersedia', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:50:18 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Database\BaseConnection.php on line 941.
+ 1 SYSTEMPATH\Model.php(714): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(920): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Peminjam\Home.php(51): CodeIgniter\Model->__call('getAlatTersedia', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:52:04 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Database\BaseConnection.php on line 941.
+ 1 SYSTEMPATH\Model.php(714): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(920): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Peminjam\Home.php(51): CodeIgniter\Model->__call('getAlatTersedia', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:52:06 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Database\BaseConnection.php on line 941.
+ 1 SYSTEMPATH\Model.php(714): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(920): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Peminjam\Home.php(51): CodeIgniter\Model->__call('getAlatTersedia', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 18:52:08 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: peminjam/dashboard/alat]
+in SYSTEMPATH\Database\BaseConnection.php on line 941.
+ 1 SYSTEMPATH\Model.php(714): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(920): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Peminjam\Home.php(51): CodeIgniter\Model->__call('getAlatTersedia', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarAlat()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:09:38 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:09:58 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:09:59 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:09:59 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:10:18 --> ErrorException: Undefined variable $data
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Controllers\Peminjam\Tools.php on line 29.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Controllers\\Peminjam\\Tools.php', 29)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:10:19 --> ErrorException: Undefined variable $data
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Controllers\Peminjam\Tools.php on line 29.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Controllers\\Peminjam\\Tools.php', 29)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:10:25 --> ErrorException: Undefined variable $data
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Controllers\Peminjam\Tools.php on line 21.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(21): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Controllers\\Peminjam\\Tools.php', 21)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:10:26 --> ErrorException: Undefined variable $data
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Controllers\Peminjam\Tools.php on line 21.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(21): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Controllers\\Peminjam\\Tools.php', 21)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:10:26 --> ErrorException: Undefined variable $data
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Controllers\Peminjam\Tools.php on line 21.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(21): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Controllers\\Peminjam\\Tools.php', 21)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:10:40 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:11:24 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:11:29 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:11:30 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:11:30 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:11:30 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:11:45 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:11:46 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:11:46 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:15:26 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:15:27 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:15:27 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-04 19:15:28 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::paginate()
+[Method: GET, Route: peminjam/tools]
+in APPPATH\Models\Peminjam\Tools_model.php on line 35.
+ 1 APPPATH\Controllers\Peminjam\Tools.php(29): App\Models\Peminjam\Tools_model->getAlat(null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Tools->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Tools))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')

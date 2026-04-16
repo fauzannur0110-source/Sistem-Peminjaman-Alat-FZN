@@ -1,0 +1,656 @@
+ERROR - 2026-02-02 07:41:55 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#3 C:\xampp terbaru\htdocs\UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp terbaru\htdocs\UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+#5 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#12 {main}
+CRITICAL - 2026-02-02 07:41:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: login/process]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`.*, `roles`.`nama_role`
+FROM `users`
+JOIN `roles` ON `roles`.`id_role` = `users`.`id_role`
+WHERE `users`.`username` = :users.username:
+AND `users`.`status` = :users.status:', [...], false)
+ 3 APPPATH\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->process()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-02 07:42:37 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#3 C:\xampp terbaru\htdocs\UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp terbaru\htdocs\UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+#5 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#12 {main}
+CRITICAL - 2026-02-02 07:42:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: login/process]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`.*, `roles`.`nama_role`
+FROM `users`
+JOIN `roles` ON `roles`.`id_role` = `users`.`id_role`
+WHERE `users`.`username` = :users.username:
+AND `users`.`status` = :users.status:', [...], false)
+ 3 APPPATH\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->process()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-02 07:42:42 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#3 C:\xampp terbaru\htdocs\UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp terbaru\htdocs\UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+#5 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#12 {main}
+CRITICAL - 2026-02-02 07:42:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: login/process]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`.*, `roles`.`nama_role`
+FROM `users`
+JOIN `roles` ON `roles`.`id_role` = `users`.`id_role`
+WHERE `users`.`username` = :users.username:
+AND `users`.`status` = :users.status:', [...], false)
+ 3 APPPATH\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->process()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-02 07:42:46 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#3 C:\xampp terbaru\htdocs\UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp terbaru\htdocs\UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+#5 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#12 {main}
+CRITICAL - 2026-02-02 07:42:46 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: login/process]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`.*, `roles`.`nama_role`
+FROM `users`
+JOIN `roles` ON `roles`.`id_role` = `users`.`id_role`
+WHERE `users`.`username` = :users.username:
+AND `users`.`status` = :users.status:', [...], false)
+ 3 APPPATH\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Login.php(37): App\Models\Login_model->cekLogin('adminfauzan', 'fauzan123')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->process()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 08:48:24 --> ErrorException: Undefined variable $monthFilter
+[Method: GET, Route: admin/loans]
+in APPPATH\Views\Admin\loans_view.php on line 1099.
+ 1 APPPATH\Views\Admin\loans_view.php(1099): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $monthFilter', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\loans_view.php', 1099)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(59): view('admin/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 09:37:13 --> ErrorException: Undefined variable $filter
+[Method: GET, Route: admin/activities]
+in APPPATH\Views\Admin\activities_view.php on line 936.
+ 1 APPPATH\Views\Admin\activities_view.php(936): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $filter', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\activities_view.php', 936)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\activities_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/activities_view', [], true)
+ 5 APPPATH\Controllers\Admin\Activities.php(65): view('admin/activities_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 12:53:55 --> ErrorException: Undefined array key "keterangan"
+[Method: GET, Route: admin/returns/detail/3]
+in APPPATH\Views\Admin\returns_detail_view.php on line 950.
+ 1 APPPATH\Views\Admin\returns_detail_view.php(950): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "keterangan"', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php', 950)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_detail_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(340): view('admin/returns_detail_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->detail('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 12:54:26 --> ErrorException: Undefined array key "keterangan"
+[Method: GET, Route: admin/returns/detail/4]
+in APPPATH\Views\Admin\returns_detail_view.php on line 950.
+ 1 APPPATH\Views\Admin\returns_detail_view.php(950): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "keterangan"', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php', 950)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_detail_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(340): view('admin/returns_detail_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->detail('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 12:55:05 --> ErrorException: Undefined array key "keterangan"
+[Method: GET, Route: admin/returns/detail/4]
+in APPPATH\Views\Admin\returns_detail_view.php on line 950.
+ 1 APPPATH\Views\Admin\returns_detail_view.php(950): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "keterangan"', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php', 950)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_detail_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(340): view('admin/returns_detail_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->detail('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 12:55:10 --> ErrorException: Undefined array key "keterangan"
+[Method: GET, Route: admin/returns/detail/4]
+in APPPATH\Views\Admin\returns_detail_view.php on line 950.
+ 1 APPPATH\Views\Admin\returns_detail_view.php(950): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "keterangan"', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php', 950)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_detail_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(340): view('admin/returns_detail_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->detail('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 12:56:32 --> ErrorException: Undefined array key "keterangan"
+[Method: GET, Route: admin/returns/detail/1]
+in APPPATH\Views\Admin\returns_detail_view.php on line 950.
+ 1 APPPATH\Views\Admin\returns_detail_view.php(950): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "keterangan"', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php', 950)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_detail_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(340): view('admin/returns_detail_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->detail('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 13:04:22 --> ErrorException: Undefined array key "keterangan"
+[Method: GET, Route: admin/returns/detail/4]
+in APPPATH\Views\Admin\returns_detail_view.php on line 581.
+ 1 APPPATH\Views\Admin\returns_detail_view.php(581): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "keterangan"', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php', 581)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Admin\\returns_detail_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/returns_detail_view', [], true)
+ 5 APPPATH\Controllers\Admin\Returns.php(348): view('admin/returns_detail_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Returns->detail('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 13:38:06 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: petugas/returns]
+in APPPATH\Views\Petugas\returns_view.php on line 959.
+ 1 APPPATH\Views\Petugas\returns_view.php(959): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php', 959)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(45): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 13:38:10 --> ErrorException: Undefined property: stdClass::$nama_kategori
+[Method: GET, Route: petugas/loans]
+in APPPATH\Views\Petugas\loans_view.php on line 953.
+ 1 APPPATH\Views\Petugas\loans_view.php(953): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_kategori', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php', 953)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loans_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Loans.php(51): view('petugas/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 13:39:09 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 13:39:10 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 13:39:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 13:39:15 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 13:39:17 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 13:57:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "petugas/return_view.php"
+[Method: GET, Route: petugas/home/return/7]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('petugas/return_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/return_view', [], true)
+ 3 APPPATH\Controllers\Petugas\Home.php(63): view('petugas/return_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Home->returnItem('7')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 14:00:32 --> ErrorException: Undefined property: stdClass::$nama_kategori
+[Method: GET, Route: petugas/loans]
+in APPPATH\Views\Petugas\loans_view.php on line 953.
+ 1 APPPATH\Views\Petugas\loans_view.php(953): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_kategori', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php', 953)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loans_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Loans.php(51): view('petugas/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 14:00:34 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: petugas/returns]
+in APPPATH\Views\Petugas\returns_view.php on line 959.
+ 1 APPPATH\Views\Petugas\returns_view.php(959): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php', 959)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(45): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 14:04:35 --> ErrorException: Undefined property: stdClass::$nama_kategori
+[Method: GET, Route: petugas/loans]
+in APPPATH\Views\Petugas\loans_view.php on line 953.
+ 1 APPPATH\Views\Petugas\loans_view.php(953): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_kategori', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php', 953)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loans_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Loans.php(51): view('petugas/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 16:03:04 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 16:03:05 --> ErrorException: Undefined variable $pager
+[Method: GET, Route: peminjam/dashboard/pinjaman]
+in APPPATH\Views\Peminjam\pinjaman_view.php on line 1088.
+ 1 APPPATH\Views\Peminjam\pinjaman_view.php(1088): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pager', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php', 1088)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\pinjaman_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/pinjaman_view', [], true)
+ 5 APPPATH\Controllers\Peminjam\Home.php(83): view('Peminjam/pinjaman_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->daftarPinjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 16:03:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 16:03:15 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 16:03:18 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Peminjam/keranjang_view.php"
+[Method: GET, Route: peminjam/dashboard/keranjang]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Peminjam/keranjang_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/keranjang_view', [], true)
+ 3 APPPATH\Controllers\Peminjam\Home.php(97): view('Peminjam/keranjang_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->keranjangView()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 18:53:31 --> ErrorException: Undefined property: stdClass::$nama_kategori
+[Method: GET, Route: petugas/loans]
+in APPPATH\Views\Petugas\loans_view.php on line 953.
+ 1 APPPATH\Views\Petugas\loans_view.php(953): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_kategori', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php', 953)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loans_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Loans.php(51): view('petugas/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 18:53:43 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "petugas/return_view.php"
+[Method: GET, Route: petugas/home/return/7]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('petugas/return_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/return_view', [], true)
+ 3 APPPATH\Controllers\Petugas\Home.php(63): view('petugas/return_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Home->returnItem('7')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 18:53:52 --> ErrorException: Undefined property: stdClass::$nama_kategori
+[Method: GET, Route: petugas/loans]
+in APPPATH\Views\Petugas\loans_view.php on line 953.
+ 1 APPPATH\Views\Petugas\loans_view.php(953): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_kategori', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php', 953)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loans_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Loans.php(51): view('petugas/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 19:04:25 --> ErrorException: Undefined property: stdClass::$nama_kategori
+[Method: GET, Route: petugas/loans]
+in APPPATH\Views\Petugas\loans_view.php on line 953.
+ 1 APPPATH\Views\Petugas\loans_view.php(953): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_kategori', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php', 953)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loans_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Loans.php(51): view('petugas/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 19:51:30 --> ErrorException: Undefined property: stdClass::$nama_kategori
+[Method: GET, Route: petugas/loans]
+in APPPATH\Views\Petugas\loans_view.php on line 953.
+ 1 APPPATH\Views\Petugas\loans_view.php(953): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_kategori', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php', 953)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\loans_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/loans_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Loans.php(51): view('petugas/loans_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Loans->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 20:01:28 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: petugas/returns]
+in APPPATH\Views\Petugas\returns_view.php on line 959.
+ 1 APPPATH\Views\Petugas\returns_view.php(959): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php', 959)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(45): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 20:12:46 --> ErrorException: Undefined variable $search
+[Method: GET, Route: petugas/returns]
+in APPPATH\Controllers\Petugas\Returns.php on line 33.
+ 1 APPPATH\Controllers\Petugas\Returns.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $search', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Controllers\\Petugas\\Returns.php', 33)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-02 20:12:49 --> ErrorException: Undefined variable $search
+[Method: GET, Route: petugas/returns]
+in APPPATH\Controllers\Petugas\Returns.php on line 33.
+ 1 APPPATH\Controllers\Petugas\Returns.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $search', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Controllers\\Petugas\\Returns.php', 33)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')

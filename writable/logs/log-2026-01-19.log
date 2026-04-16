@@ -1,0 +1,232 @@
+ERROR - 2026-01-19 00:50:37 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-19 00:50:37 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 32, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-19 00:50:49 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-19 00:50:49 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 32, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-19 00:50:52 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-19 00:50:52 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 32, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-19 00:51:24 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-19 00:51:24 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 32, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-19 00:53:05 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-19 00:53:05 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 32, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-19 00:57:12 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-19 00:57:12 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 35, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-19 01:01:30 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-19 01:01:30 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 36, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+ERROR - 2026-01-19 03:24:59 --> Error in getLogs: "default" is not a valid Pager template.
+ERROR - 2026-01-19 03:24:59 --> Error trace: #0 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('default')
+#1 C:\xampp8.2\htdocs\latihan\system\Pager\Pager.php(114): CodeIgniter\Pager\Pager->displayLinks('default', 'default')
+#2 C:\xampp8.2\htdocs\latihan\app\Models\Log_model.php(73): CodeIgniter\Pager\Pager->makeLinks(1, 15, 37, 'default')
+#3 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Activities.php(124): App\Models\Log_model->getLogs(NULL, NULL, NULL, NULL, NULL, 15, 1)
+#4 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Activities->index()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#11 {main}
+CRITICAL - 2026-01-19 07:26:42 --> ErrorException: Access level to App\Controllers\Admin\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/login]
+in APPPATH\Controllers\Admin\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:31:01 --> ErrorException: Access level to App\Controllers\Admin\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: /]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:31:06 --> ErrorException: Access level to App\Controllers\Admin\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:32:00 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:32:00 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:32:00 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:36:19 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:36:20 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:36:20 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:37:34 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:37:35 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:37:35 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:37:35 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:37:35 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 07:37:35 --> ErrorException: Access level to App\Controllers\Login::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: login]
+in APPPATH\Controllers\Login.php on line 72.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:31:14 --> ErrorException: Access level to App\Controllers\Admin\Tools::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/tools]
+in APPPATH\Controllers\Admin\Tools.php on line 221.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:31:20 --> ErrorException: Access level to App\Controllers\Admin\Users::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/users]
+in APPPATH\Controllers\Admin\Users.php on line 198.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:31:24 --> ErrorException: Access level to App\Controllers\Admin\Users::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/users]
+in APPPATH\Controllers\Admin\Users.php on line 198.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:31:33 --> ErrorException: Access level to App\Controllers\Admin\Users::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/users]
+in APPPATH\Controllers\Admin\Users.php on line 198.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:31:37 --> ErrorException: Access level to App\Controllers\Admin\Users::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/users]
+in APPPATH\Controllers\Admin\Users.php on line 198.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:31:40 --> ErrorException: Access level to App\Controllers\Admin\Categories::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/categories]
+in APPPATH\Controllers\Admin\Categories.php on line 159.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:31:46 --> ErrorException: Access level to App\Controllers\Admin\Loans::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/loans]
+in APPPATH\Controllers\Admin\Loans.php on line 359.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:33:15 --> ErrorException: Access level to App\Controllers\Admin\Users::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/users]
+in APPPATH\Controllers\Admin\Users.php on line 198.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:33:20 --> ErrorException: Access level to App\Controllers\Admin\Categories::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/categories]
+in APPPATH\Controllers\Admin\Categories.php on line 159.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:33:54 --> ErrorException: Access level to App\Controllers\Admin\Tools::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/tools]
+in APPPATH\Controllers\Admin\Tools.php on line 221.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:34:14 --> ErrorException: Access level to App\Controllers\Admin\Tools::logActivity() must be protected (as in class App\Controllers\BaseController) or weaker
+[Method: GET, Route: admin/tools]
+in APPPATH\Controllers\Admin\Tools.php on line 221.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-19 09:56:35 --> CodeIgniter\Filters\Exceptions\FilterException: "auth" filter must have a matching alias defined.
+[Method: GET, Route: admin/home]
+in SYSTEMPATH\Filters\Filters.php on line 590.
+ 1 SYSTEMPATH\Filters\Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('auth')
+ 2 SYSTEMPATH\Filters\Filters.php(641): CodeIgniter\Filters\Filters->enableFilter('auth:admin', 'before')
+ 3 SYSTEMPATH\CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters([...], 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-19 10:21:57 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: admin/home]
+in SYSTEMPATH\Database\BaseConnection.php on line 941.
+ 1 SYSTEMPATH\Model.php(714): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(920): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Admin\Home.php(29): CodeIgniter\Model->__call('getDashboardStats', [])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')

@@ -1,0 +1,124 @@
+ERROR - 2026-01-26 13:38:42 --> Return error: Invalid file: "admin/loans_return_view.php"
+CRITICAL - 2026-01-26 13:44:40 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/loans_detail_view.php"
+[Method: GET, Route: admin/loans/detail/6]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/loans_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_detail_view', [], true)
+ 3 APPPATH\Controllers\Admin\Loans.php(205): view('admin/loans_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->detail('6')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-26 13:46:30 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 892.
+ 1 APPPATH\Views\Admin\reports_view.php(892): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php', 892)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-26 13:46:37 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 892.
+ 1 APPPATH\Views\Admin\reports_view.php(892): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php', 892)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-26 13:55:40 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 892.
+ 1 APPPATH\Views\Admin\reports_view.php(892): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php', 892)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-26 13:56:11 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 892.
+ 1 APPPATH\Views\Admin\reports_view.php(892): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php', 892)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-26 13:56:12 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 892.
+ 1 APPPATH\Views\Admin\reports_view.php(892): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php', 892)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-26 13:56:24 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 892.
+ 1 APPPATH\Views\Admin\reports_view.php(892): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php', 892)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-26 16:19:14 --> Error: Class "App\Models\Peminjaman_model" not found
+[Method: GET, Route: admin/returns]
+in APPPATH\Controllers\Admin\Returns.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Returns->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-26 16:19:28 --> Error: Class "App\Models\Peminjaman_model" not found
+[Method: GET, Route: admin/returns]
+in APPPATH\Controllers\Admin\Returns.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Returns->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')

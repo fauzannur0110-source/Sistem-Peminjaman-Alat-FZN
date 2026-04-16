@@ -1,0 +1,327 @@
+CRITICAL - 2026-01-27 07:26:10 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 892.
+ 1 APPPATH\Views\Admin\reports_view.php(892): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp8.2\\htdocs\\UKK\\app\\Views\\Admin\\reports_view.php', 892)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\UKK\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 08:22:44 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/peminjam_edit_view.php"
+[Method: GET, Route: admin/peminjam/edit/10]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/peminjam_edit_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/peminjam_edit_view', [], true)
+ 3 APPPATH\Controllers\Admin\Peminjam.php(85): view('admin/peminjam_edit_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->edit('10')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 08:22:48 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\Peminjaman_model::getRiwayatByUser
+[Method: GET, Route: admin/peminjam/detail/10]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Admin\Peminjam.php(52): CodeIgniter\Model->__call('getRiwayatByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->detail('10')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 13:00:37 --> ErrorException: Undefined variable $peminjam
+[Method: GET, Route: admin/peminjam/edit/10]
+in APPPATH\Controllers\Admin\Peminjam.php on line 3.
+ 1 APPPATH\Controllers\Admin\Peminjam.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $peminjam', 'C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php', 3)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(316): include_once('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Admin\\Peminjam')
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Admin\\Peminjam')
+ 6 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Admin\\Peminjam', true)
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 13:00:41 --> ErrorException: Undefined variable $peminjam
+[Method: GET, Route: admin/peminjam]
+in APPPATH\Controllers\Admin\Peminjam.php on line 3.
+ 1 APPPATH\Controllers\Admin\Peminjam.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $peminjam', 'C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php', 3)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(316): include_once('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Admin\\Peminjam')
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Admin\\Peminjam')
+ 6 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Admin\\Peminjam', true)
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 13:00:43 --> ErrorException: Undefined variable $peminjam
+[Method: GET, Route: admin/peminjam]
+in APPPATH\Controllers\Admin\Peminjam.php on line 3.
+ 1 APPPATH\Controllers\Admin\Peminjam.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $peminjam', 'C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php', 3)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(316): include_once('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Admin\\Peminjam')
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Admin\\Peminjam')
+ 6 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Admin\\Peminjam', true)
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 13:01:10 --> ErrorException: Undefined variable $peminjam
+[Method: GET, Route: admin/peminjam]
+in APPPATH\Controllers\Admin\Peminjam.php on line 3.
+ 1 APPPATH\Controllers\Admin\Peminjam.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $peminjam', 'C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php', 3)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(316): include_once('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Admin\\Peminjam')
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Admin\\Peminjam')
+ 6 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Admin\\Peminjam', true)
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 13:01:45 --> ErrorException: Undefined variable $peminjam
+[Method: GET, Route: admin/peminjam]
+in APPPATH\Controllers\Admin\Peminjam.php on line 3.
+ 1 APPPATH\Controllers\Admin\Peminjam.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $peminjam', 'C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php', 3)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(316): include_once('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Admin\\Peminjam')
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Admin\\Peminjam')
+ 6 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Admin\\Peminjam', true)
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 13:02:50 --> ErrorException: Undefined property: stdClass::$nama_alat
+[Method: GET, Route: admin/reports]
+in APPPATH\Views\Admin\reports_view.php on line 898.
+ 1 APPPATH\Views\Admin\reports_view.php(898): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_alat', 'C:\\xampp8.2\\htdocs\\UKK\\app\\Views\\Admin\\reports_view.php', 898)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\UKK\\app\\Views\\Admin\\reports_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/reports_view', [], true)
+ 5 APPPATH\Controllers\Admin\Reports.php(52): view('admin/reports_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Reports->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 13:10:47 --> ErrorException: Undefined property: App\Controllers\Admin\Peminjam::$db
+[Method: GET, Route: admin/peminjam/edit/10]
+in APPPATH\Controllers\Admin\Peminjam.php on line 70.
+ 1 APPPATH\Controllers\Admin\Peminjam.php(70): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Peminjam::$db', 'C:\\xampp8.2\\htdocs\\UKK\\app\\Controllers\\Admin\\Peminjam.php', 70)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->edit('10')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 17:16:14 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\Peminjaman_model::getRiwayatByUser
+[Method: GET, Route: admin/peminjam/detail/10]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Admin\Peminjam.php(52): CodeIgniter\Model->__call('getRiwayatByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->detail('10')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-01-27 17:25:26 --> mysqli_sql_exception: Unknown column 'pg.id_user' in 'where clause' in C:\xampp8.2\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `u`.`id_...', 0)
+#1 C:\xampp8.2\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `u`.`id_...')
+#2 C:\xampp8.2\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `u`.`id_...')
+#3 C:\xampp8.2\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_...', Array, false)
+#4 C:\xampp8.2\htdocs\UKK\app\Models\DetailPeminjam_model.php(49): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\UKK\app\Controllers\Admin\Peminjam.php(35): App\Models\DetailPeminjam_model->getPeminjamLengkap()
+#6 C:\xampp8.2\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->index()
+#7 C:\xampp8.2\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+#8 C:\xampp8.2\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+CRITICAL - 2026-01-27 17:25:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pg.id_user' in 'where clause'
+[Method: GET, Route: admin/peminjam]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`status` as `status_akun`, `dp`.`nisn`, `dp`.`kelas`, `dp`.`jurusan`, `dp`.`alamat`, `dp`.`no_telp`, `dp`.`email`, `dp`.`nama_wali`, `dp`.`no_telp_wali`, `dp`.`foto_profil`, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user) as total_peminjaman, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user AND p.status = "dipinjam") as peminjaman_aktif, (SELECT SUM(denda) FROM pengembalian pg WHERE pg.id_user = u.id_user AND pg.status_denda = "belum_lunas") as total_denda, `u`.`created_at` as `tanggal_bergabung`
+FROM `users` `u`
+LEFT JOIN `detail_peminjam` `dp` ON `dp`.`id_user` = `u`.`id_user`
+WHERE `u`.`id_role` = :u.id_role:
+ORDER BY `u`.`nama` ASC', [...], false)
+ 2 APPPATH\Models\DetailPeminjam_model.php(49): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Peminjam.php(35): App\Models\DetailPeminjam_model->getPeminjamLengkap()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 17:25:26 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pg.id_user' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`status` as `status_akun`, `dp`.`nisn`, `dp`.`kelas`, `dp`.`jurusan`, `dp`.`alamat`, `dp`.`no_telp`, `dp`.`email`, `dp`.`nama_wali`, `dp`.`no_telp_wali`, `dp`.`foto_profil`, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user) as total_peminjaman, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user AND p.status = "dipinjam") as peminjaman_aktif, (SELECT SUM(denda) FROM pengembalian pg WHERE pg.id_user = u.id_user AND pg.status_denda = "belum_lunas") as total_denda, `u`.`created_at` as `tanggal_bergabung`
+FROM `users` `u`
+LEFT JOIN `detail_peminjam` `dp` ON `dp`.`id_user` = `u`.`id_user`
+WHERE `u`.`id_role` = 3
+ORDER BY `u`.`nama` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`status` as `status_akun`, `dp`.`nisn`, `dp`.`kelas`, `dp`.`jurusan`, `dp`.`alamat`, `dp`.`no_telp`, `dp`.`email`, `dp`.`nama_wali`, `dp`.`no_telp_wali`, `dp`.`foto_profil`, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user) as total_peminjaman, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user AND p.status = "dipinjam") as peminjaman_aktif, (SELECT SUM(denda) FROM pengembalian pg WHERE pg.id_user = u.id_user AND pg.status_denda = "belum_lunas") as total_denda, `u`.`created_at` as `tanggal_bergabung`
+FROM `users` `u`
+LEFT JOIN `detail_peminjam` `dp` ON `dp`.`id_user` = `u`.`id_user`
+WHERE `u`.`id_role` = 3
+ORDER BY `u`.`nama` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`status` as `status_akun`, `dp`.`nisn`, `dp`.`kelas`, `dp`.`jurusan`, `dp`.`alamat`, `dp`.`no_telp`, `dp`.`email`, `dp`.`nama_wali`, `dp`.`no_telp_wali`, `dp`.`foto_profil`, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user) as total_peminjaman, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user AND p.status = "dipinjam") as peminjaman_aktif, (SELECT SUM(denda) FROM pengembalian pg WHERE pg.id_user = u.id_user AND pg.status_denda = "belum_lunas") as total_denda, `u`.`created_at` as `tanggal_bergabung`
+FROM `users` `u`
+LEFT JOIN `detail_peminjam` `dp` ON `dp`.`id_user` = `u`.`id_user`
+WHERE `u`.`id_role` = :u.id_role:
+ORDER BY `u`.`nama` ASC', [...], false)
+ 4 APPPATH\Models\DetailPeminjam_model.php(49): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Peminjam.php(35): App\Models\DetailPeminjam_model->getPeminjamLengkap()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 17:25:26 --> [Caused by] mysqli_sql_exception: Unknown column 'pg.id_user' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`status` as `status_akun`, `dp`.`nisn`, `dp`.`kelas`, `dp`.`jurusan`, `dp`.`alamat`, `dp`.`no_telp`, `dp`.`email`, `dp`.`nama_wali`, `dp`.`no_telp_wali`, `dp`.`foto_profil`, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user) as total_peminjaman, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user AND p.status = "dipinjam") as peminjaman_aktif, (SELECT SUM(denda) FROM pengembalian pg WHERE pg.id_user = u.id_user AND pg.status_denda = "belum_lunas") as total_denda, `u`.`created_at` as `tanggal_bergabung`
+FROM `users` `u`
+LEFT JOIN `detail_peminjam` `dp` ON `dp`.`id_user` = `u`.`id_user`
+WHERE `u`.`id_role` = 3
+ORDER BY `u`.`nama` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`status` as `status_akun`, `dp`.`nisn`, `dp`.`kelas`, `dp`.`jurusan`, `dp`.`alamat`, `dp`.`no_telp`, `dp`.`email`, `dp`.`nama_wali`, `dp`.`no_telp_wali`, `dp`.`foto_profil`, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user) as total_peminjaman, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user AND p.status = "dipinjam") as peminjaman_aktif, (SELECT SUM(denda) FROM pengembalian pg WHERE pg.id_user = u.id_user AND pg.status_denda = "belum_lunas") as total_denda, `u`.`created_at` as `tanggal_bergabung`
+FROM `users` `u`
+LEFT JOIN `detail_peminjam` `dp` ON `dp`.`id_user` = `u`.`id_user`
+WHERE `u`.`id_role` = 3
+ORDER BY `u`.`nama` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`status` as `status_akun`, `dp`.`nisn`, `dp`.`kelas`, `dp`.`jurusan`, `dp`.`alamat`, `dp`.`no_telp`, `dp`.`email`, `dp`.`nama_wali`, `dp`.`no_telp_wali`, `dp`.`foto_profil`, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user) as total_peminjaman, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user AND p.status = "dipinjam") as peminjaman_aktif, (SELECT SUM(denda) FROM pengembalian pg WHERE pg.id_user = u.id_user AND pg.status_denda = "belum_lunas") as total_denda, `u`.`created_at` as `tanggal_bergabung`
+FROM `users` `u`
+LEFT JOIN `detail_peminjam` `dp` ON `dp`.`id_user` = `u`.`id_user`
+WHERE `u`.`id_role` = 3
+ORDER BY `u`.`nama` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`status` as `status_akun`, `dp`.`nisn`, `dp`.`kelas`, `dp`.`jurusan`, `dp`.`alamat`, `dp`.`no_telp`, `dp`.`email`, `dp`.`nama_wali`, `dp`.`no_telp_wali`, `dp`.`foto_profil`, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user) as total_peminjaman, (SELECT COUNT(*) FROM peminjaman p WHERE p.id_user = u.id_user AND p.status = "dipinjam") as peminjaman_aktif, (SELECT SUM(denda) FROM pengembalian pg WHERE pg.id_user = u.id_user AND pg.status_denda = "belum_lunas") as total_denda, `u`.`created_at` as `tanggal_bergabung`
+FROM `users` `u`
+LEFT JOIN `detail_peminjam` `dp` ON `dp`.`id_user` = `u`.`id_user`
+WHERE `u`.`id_role` = :u.id_role:
+ORDER BY `u`.`nama` ASC', [...], false)
+ 5 APPPATH\Models\DetailPeminjam_model.php(49): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Peminjam.php(35): App\Models\DetailPeminjam_model->getPeminjamLengkap()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 17:54:06 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\Peminjaman_model::getRiwayatByUser
+[Method: GET, Route: admin/peminjam/detail/10]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Admin\Peminjam.php(52): CodeIgniter\Model->__call('getRiwayatByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->detail('10')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-01-27 18:17:49 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in C:\xampp8.2\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `users` ...', 0)
+#1 C:\xampp8.2\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` ...')
+#2 C:\xampp8.2\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` ...')
+#3 C:\xampp8.2\htdocs\UKK\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `users` ...', Array, false)
+#4 C:\xampp8.2\htdocs\UKK\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp8.2\htdocs\UKK\system\BaseModel.php(1027): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp8.2\htdocs\UKK\system\Model.php(863): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp8.2\htdocs\UKK\app\Controllers\Admin\Peminjam.php(140): CodeIgniter\Model->update('8', Array)
+#8 C:\xampp8.2\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->update('8')
+#9 C:\xampp8.2\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+#10 C:\xampp8.2\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp8.2\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp8.2\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp8.2\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp8.2\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#15 {main}
+CRITICAL - 2026-01-27 18:17:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/peminjam_detail_view.php"
+[Method: GET, Route: admin/peminjam/detail/8]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/peminjam_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/peminjam_detail_view', [], true)
+ 3 APPPATH\Controllers\Admin\Peminjam.php(64): view('admin/peminjam_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->detail('8')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-01-27 18:19:31 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in C:\xampp8.2\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `users` ...', 0)
+#1 C:\xampp8.2\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` ...')
+#2 C:\xampp8.2\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` ...')
+#3 C:\xampp8.2\htdocs\UKK\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `users` ...', Array, false)
+#4 C:\xampp8.2\htdocs\UKK\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp8.2\htdocs\UKK\system\BaseModel.php(1027): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp8.2\htdocs\UKK\system\Model.php(863): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp8.2\htdocs\UKK\app\Controllers\Admin\Peminjam.php(140): CodeIgniter\Model->update('8', Array)
+#8 C:\xampp8.2\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->update('8')
+#9 C:\xampp8.2\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+#10 C:\xampp8.2\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp8.2\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp8.2\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp8.2\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\xampp8.2\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#15 {main}
+CRITICAL - 2026-01-27 18:19:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/peminjam_detail_view.php"
+[Method: GET, Route: admin/peminjam/detail/8]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/peminjam_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/peminjam_detail_view', [], true)
+ 3 APPPATH\Controllers\Admin\Peminjam.php(64): view('admin/peminjam_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->detail('8')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-01-27 18:19:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/peminjam_detail_view.php"
+[Method: GET, Route: admin/peminjam/detail/8]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/peminjam_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/peminjam_detail_view', [], true)
+ 3 APPPATH\Controllers\Admin\Peminjam.php(64): view('admin/peminjam_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Peminjam->detail('8')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Peminjam))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\UKK\\public\\index.php')

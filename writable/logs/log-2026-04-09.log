@@ -1,0 +1,2432 @@
+DEBUG - 2026-04-09 06:55:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-09 06:58:00 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: login/process]
+in SYSTEMPATH\Debug\Exceptions.php on line 208.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2026-04-09 06:58:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 06:58:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 06:58:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 06:58:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 06:58:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 06:58:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:00:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:01:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-09 07:01:57 --> Error connecting to the database: ErrorException: mysqli::real_connect(): Error while reading greeting packet. PID=17212 in C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'mysqli::real_co...', 'C:\\xampp 8.2\\ht...', 201)
+#1 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'ukk_peminjaman_...', 3306, '', 0)
+#2 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#3 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#4 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#5 C:\xampp 8.2\htdocs\peminjaman alat UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp 8.2\htdocs\peminjaman alat UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('petugasfauzan', 'fauzan123')
+#7 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#8 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#9 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp 8.2\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2\\ht...')
+#14 {main}
+
+Next mysqli_sql_exception: MySQL server has gone away in C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'ukk_peminjaman_...', 3306, '', 0)
+#1 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#4 C:\xampp 8.2\htdocs\peminjaman alat UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp 8.2\htdocs\peminjaman alat UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('petugasfauzan', 'fauzan123')
+#6 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#7 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#8 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2\\ht...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away in C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`....', Array, false)
+#3 C:\xampp 8.2\htdocs\peminjaman alat UKK\app\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp 8.2\htdocs\peminjaman alat UKK\app\Controllers\Login.php(37): App\Models\Login_model->cekLogin('petugasfauzan', 'fauzan123')
+#5 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Login->process()
+#6 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#7 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp 8.2\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp 8.2\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2\\ht...')
+#12 {main}
+CRITICAL - 2026-04-09 07:01:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: MySQL server has gone away
+[Method: POST, Route: login/process]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `users`.*, `roles`.`nama_role`
+FROM `users`
+JOIN `roles` ON `roles`.`id_role` = `users`.`id_role`
+WHERE `users`.`username` = :users.username:
+AND `users`.`status` = :users.status:', [...], false)
+ 3 APPPATH\Models\Login_model.php(23): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Login.php(37): App\Models\Login_model->cekLogin('petugasfauzan', 'fauzan123')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->process()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 07:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:12:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:12:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:13:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:13:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:13:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:13:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:14:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:14:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:14:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:14:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:14:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:14:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:14:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:15:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:15:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:16:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:18:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 07:18:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 07:18:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 07:18:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:18:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:18:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:18:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:18:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:18:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:18:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:18:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-09 07:23:09 --> mysqli_sql_exception: Unknown column 'kondisi_kembali' in 'field list' in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(356): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('3', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('3')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+ERROR - 2026-04-09 07:23:09 --> mysqli_sql_exception: Table 'ukk_peminjaman_alat.activity_logs' doesn't exist in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(368): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('3', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('3')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+DEBUG - 2026-04-09 07:23:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-09 07:23:14 --> mysqli_sql_exception: Unknown column 'kondisi_kembali' in 'field list' in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(356): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('5', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('5')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+ERROR - 2026-04-09 07:23:14 --> mysqli_sql_exception: Table 'ukk_peminjaman_alat.activity_logs' doesn't exist in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(368): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('5', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('5')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+DEBUG - 2026-04-09 07:23:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-09 07:23:20 --> mysqli_sql_exception: Unknown column 'kondisi_kembali' in 'field list' in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(356): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('4', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('4')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+ERROR - 2026-04-09 07:23:20 --> mysqli_sql_exception: Table 'ukk_peminjaman_alat.activity_logs' doesn't exist in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(368): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('4', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('4')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+DEBUG - 2026-04-09 07:23:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-09 07:23:26 --> mysqli_sql_exception: Unknown column 'kondisi_kembali' in 'field list' in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(356): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('2', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('2')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+ERROR - 2026-04-09 07:23:26 --> mysqli_sql_exception: Table 'ukk_peminjaman_alat.activity_logs' doesn't exist in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(368): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('2', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('2')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+DEBUG - 2026-04-09 07:23:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 07:23:36 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1264.
+ 1 APPPATH\Views\Petugas\returns_view.php(1264): number_format(null, 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(64): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 07:23:36 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\Petugas\returns_view.php on line 1749.
+ 1 APPPATH\Views\Petugas\returns_view.php(1749): number_format(null, 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\app\\Views\\Petugas\\returns_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/returns_view', [], true)
+ 5 APPPATH\Controllers\Petugas\Returns.php(64): view('petugas/returns_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Returns->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Returns))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 07:23:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:46 --> calculateDamageFines - detail_alat: [{"id_alat":"26","jumlah":"1","harga_beli":"800000","kondisi_sekarang":"baik","nama_alat":"Access Point TP-Link"}]
+DEBUG - 2026-04-09 07:23:46 --> calculateDamageFines - alat_conditions: {"26":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:23:46 --> [calculateDamageFines] Alat ID 26 (Access Point TP-Link): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 800000, Total Denda 0
+DEBUG - 2026-04-09 07:23:46 --> calculateDamageFines - detail_alat: [{"id_alat":"26","jumlah":"1","harga_beli":"800000","kondisi_sekarang":"baik","nama_alat":"Access Point TP-Link"}]
+DEBUG - 2026-04-09 07:23:46 --> calculateDamageFines - alat_conditions: {"26":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:23:46 --> [calculateDamageFines] Alat ID 26 (Access Point TP-Link): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 800000, Total Denda 0
+INFO - 2026-04-09 07:23:46 --> [processReturn] Alat ID 26 (Access Point TP-Link) dikembalikan dengan distribusi: baik 1, rusak ringan 0, rusak berat 0, hilang 0
+DEBUG - 2026-04-09 07:23:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:23:56 --> calculateDamageFines - detail_alat: [{"id_alat":"12","jumlah":"1","harga_beli":"11000000","kondisi_sekarang":"baik","nama_alat":"All-in-One PC"}]
+DEBUG - 2026-04-09 07:23:56 --> calculateDamageFines - alat_conditions: {"12":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:23:56 --> [calculateDamageFines] Alat ID 12 (All-in-One PC): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 11000000, Total Denda 0
+DEBUG - 2026-04-09 07:23:56 --> calculateDamageFines - detail_alat: [{"id_alat":"12","jumlah":"1","harga_beli":"11000000","kondisi_sekarang":"baik","nama_alat":"All-in-One PC"}]
+DEBUG - 2026-04-09 07:23:56 --> calculateDamageFines - alat_conditions: {"12":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:23:56 --> [calculateDamageFines] Alat ID 12 (All-in-One PC): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 11000000, Total Denda 0
+INFO - 2026-04-09 07:23:56 --> [processReturn] Alat ID 12 (All-in-One PC) dikembalikan dengan distribusi: baik 1, rusak ringan 0, rusak berat 0, hilang 0
+DEBUG - 2026-04-09 07:23:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:06 --> calculateDamageFines - detail_alat: [{"id_alat":"35","jumlah":"1","harga_beli":"400000","kondisi_sekarang":"baik","nama_alat":"Arduino Uno Kit"}]
+DEBUG - 2026-04-09 07:24:06 --> calculateDamageFines - alat_conditions: {"35":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:24:06 --> [calculateDamageFines] Alat ID 35 (Arduino Uno Kit): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 400000, Total Denda 0
+DEBUG - 2026-04-09 07:24:06 --> calculateDamageFines - detail_alat: [{"id_alat":"35","jumlah":"1","harga_beli":"400000","kondisi_sekarang":"baik","nama_alat":"Arduino Uno Kit"}]
+DEBUG - 2026-04-09 07:24:06 --> calculateDamageFines - alat_conditions: {"35":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:24:06 --> [calculateDamageFines] Alat ID 35 (Arduino Uno Kit): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 400000, Total Denda 0
+INFO - 2026-04-09 07:24:06 --> [processReturn] Alat ID 35 (Arduino Uno Kit) dikembalikan dengan distribusi: baik 1, rusak ringan 0, rusak berat 0, hilang 0
+DEBUG - 2026-04-09 07:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:19 --> calculateDamageFines - detail_alat: [{"id_alat":"26","jumlah":"1","harga_beli":"800000","kondisi_sekarang":"baik","nama_alat":"Access Point TP-Link"}]
+DEBUG - 2026-04-09 07:24:19 --> calculateDamageFines - alat_conditions: {"26":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:24:19 --> [calculateDamageFines] Alat ID 26 (Access Point TP-Link): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 800000, Total Denda 0
+DEBUG - 2026-04-09 07:24:19 --> calculateDamageFines - detail_alat: [{"id_alat":"26","jumlah":"1","harga_beli":"800000","kondisi_sekarang":"baik","nama_alat":"Access Point TP-Link"}]
+DEBUG - 2026-04-09 07:24:19 --> calculateDamageFines - alat_conditions: {"26":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:24:19 --> [calculateDamageFines] Alat ID 26 (Access Point TP-Link): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 800000, Total Denda 0
+INFO - 2026-04-09 07:24:19 --> [processReturn] Alat ID 26 (Access Point TP-Link) dikembalikan dengan distribusi: baik 1, rusak ringan 0, rusak berat 0, hilang 0
+DEBUG - 2026-04-09 07:24:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:28 --> calculateDamageFines - detail_alat: [{"id_alat":"35","jumlah":"1","harga_beli":"400000","kondisi_sekarang":"baik","nama_alat":"Arduino Uno Kit"}]
+DEBUG - 2026-04-09 07:24:28 --> calculateDamageFines - alat_conditions: {"35":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:24:28 --> [calculateDamageFines] Alat ID 35 (Arduino Uno Kit): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 400000, Total Denda 0
+DEBUG - 2026-04-09 07:24:28 --> calculateDamageFines - detail_alat: [{"id_alat":"35","jumlah":"1","harga_beli":"400000","kondisi_sekarang":"baik","nama_alat":"Arduino Uno Kit"}]
+DEBUG - 2026-04-09 07:24:28 --> calculateDamageFines - alat_conditions: {"35":{"baik":1,"rusak_ringan":0,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 07:24:28 --> [calculateDamageFines] Alat ID 35 (Arduino Uno Kit): Baik: 1, Rusak Ringan: 0, Rusak Berat: 0, Hilang: 0, Harga 400000, Total Denda 0
+INFO - 2026-04-09 07:24:28 --> [processReturn] Alat ID 35 (Arduino Uno Kit) dikembalikan dengan distribusi: baik 1, rusak ringan 0, rusak berat 0, hilang 0
+DEBUG - 2026-04-09 07:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 07:24:35 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 07:24:35 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 07:24:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:25:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:25:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:25:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:25:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:25:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 07:25:15 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 07:25:15 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 07:25:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:25:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:25:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:25:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:25:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:26:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:26:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:26:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:26:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:33:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:33:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:33:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:33:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:33:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:33:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:34:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:34:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:34:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:34:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:35:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:35:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:35:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:35:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:40:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:40:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:40:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:40:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:41:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:41:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:41:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:41:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:44:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 07:44:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 07:44:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 07:44:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:44:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:44:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:44:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:44:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:44:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:45:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:45:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:45:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:45:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:45:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:45:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:45:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:45:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:45:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:46:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:46:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:46:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:46:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:46:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:46:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 07:47:50 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 07:47:50 --> Jumlah data ditemukan: 7
+INFO - 2026-04-09 07:47:50 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 07:47:50 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:50 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 07:47:50 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:50 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 07:47:50 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:50 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 07:47:50 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:50 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 07:47:50 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:50 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 07:47:50 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:50 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 07:47:50 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:50 --> Total peminjaman ditemukan: 7
+INFO - 2026-04-09 07:47:50 --> Sample data: Array
+(
+    [id_peminjaman] => 7
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 07:46:18
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+    [qr_code_token] => YP3XJLBW
+    [qr_token_expiry] => 2026-04-16 07:45:13
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 07:44:59
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 7
+                    [id_peminjaman] => 7
+                    [id_alat] => 38
+                    [jumlah] => 1
+                    [jumlah_diambil] => 1
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Breadboard + Jumper
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Pendukung
+                    [stok] => 24
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 1
+    [nama_alat] => Breadboard + Jumper (1 unit)
+    [nama_kategori] => Perangkat Pendukung
+)
+
+DEBUG - 2026-04-09 07:47:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:47:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 07:47:56 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 07:47:56 --> Jumlah data ditemukan: 7
+INFO - 2026-04-09 07:47:56 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 07:47:56 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:56 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 07:47:56 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:56 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 07:47:56 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:56 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 07:47:56 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:56 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 07:47:56 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:56 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 07:47:56 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:56 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 07:47:56 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:47:56 --> Total peminjaman ditemukan: 7
+INFO - 2026-04-09 07:47:56 --> Sample data: Array
+(
+    [id_peminjaman] => 7
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 07:46:18
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+    [qr_code_token] => YP3XJLBW
+    [qr_token_expiry] => 2026-04-16 07:45:13
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 07:44:59
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 7
+                    [id_peminjaman] => 7
+                    [id_alat] => 38
+                    [jumlah] => 1
+                    [jumlah_diambil] => 1
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Breadboard + Jumper
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Pendukung
+                    [stok] => 24
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 1
+    [nama_alat] => Breadboard + Jumper (1 unit)
+    [nama_kategori] => Perangkat Pendukung
+)
+
+DEBUG - 2026-04-09 07:57:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 07:57:01 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 07:57:01 --> Jumlah data ditemukan: 7
+INFO - 2026-04-09 07:57:01 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 07:57:01 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:01 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 07:57:01 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:01 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 07:57:01 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:01 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 07:57:01 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:01 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 07:57:01 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:01 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 07:57:01 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:01 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 07:57:01 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:01 --> Total peminjaman ditemukan: 7
+INFO - 2026-04-09 07:57:01 --> Sample data: Array
+(
+    [id_peminjaman] => 7
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 07:46:18
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+    [qr_code_token] => YP3XJLBW
+    [qr_token_expiry] => 2026-04-16 07:45:13
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 07:44:59
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 7
+                    [id_peminjaman] => 7
+                    [id_alat] => 38
+                    [jumlah] => 1
+                    [jumlah_diambil] => 1
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Breadboard + Jumper
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Pendukung
+                    [stok] => 24
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 1
+    [nama_alat] => Breadboard + Jumper (1 unit)
+    [nama_kategori] => Perangkat Pendukung
+)
+
+DEBUG - 2026-04-09 07:57:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:57:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 07:57:09 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 07:57:09 --> Jumlah data ditemukan: 7
+INFO - 2026-04-09 07:57:09 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 07:57:09 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:09 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 07:57:09 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:09 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 07:57:09 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:09 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 07:57:09 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:09 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 07:57:09 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:09 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 07:57:09 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:09 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 07:57:09 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 07:57:09 --> Total peminjaman ditemukan: 7
+INFO - 2026-04-09 07:57:09 --> Sample data: Array
+(
+    [id_peminjaman] => 7
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 07:46:18
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+    [qr_code_token] => YP3XJLBW
+    [qr_token_expiry] => 2026-04-16 07:45:13
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 07:44:59
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 7
+                    [id_peminjaman] => 7
+                    [id_alat] => 38
+                    [jumlah] => 1
+                    [jumlah_diambil] => 1
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Breadboard + Jumper
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Pendukung
+                    [stok] => 24
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 1
+    [nama_alat] => Breadboard + Jumper (1 unit)
+    [nama_kategori] => Perangkat Pendukung
+)
+
+DEBUG - 2026-04-09 07:57:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:57:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:57:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:57:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:57:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 07:57:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 09:42:43 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 09:42:43 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 09:42:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:42:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:43:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:44:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:44:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:44:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:44:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:44:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:44:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:44:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:44:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:45:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:45:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:45:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:45:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:45:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:45:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:45:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:45:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-09 09:45:53 --> mysqli_sql_exception: Unknown column 'kondisi_kembali' in 'field list' in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(356): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('6', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('6')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+ERROR - 2026-04-09 09:45:53 --> mysqli_sql_exception: Table 'ukk_peminjaman_alat.activity_logs' doesn't exist in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(368): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('6', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('6')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+DEBUG - 2026-04-09 09:45:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:31 --> calculateDamageFines - detail_alat: [{"id_alat":"12","jumlah":"2","harga_beli":"11000000","kondisi_sekarang":"baik","nama_alat":"All-in-One PC"}]
+DEBUG - 2026-04-09 09:46:31 --> calculateDamageFines - alat_conditions: {"12":{"baik":1,"rusak_ringan":1,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 09:46:31 --> [calculateDamageFines] Alat ID 12 (All-in-One PC): Baik: 1, Rusak Ringan: 1, Rusak Berat: 0, Hilang: 0, Harga 11000000, Total Denda 2750000
+DEBUG - 2026-04-09 09:46:31 --> calculateDamageFines - detail_alat: [{"id_alat":"12","jumlah":"2","harga_beli":"11000000","kondisi_sekarang":"baik","nama_alat":"All-in-One PC"}]
+DEBUG - 2026-04-09 09:46:31 --> calculateDamageFines - alat_conditions: {"12":{"baik":1,"rusak_ringan":1,"rusak_berat":0,"hilang":0}}
+INFO - 2026-04-09 09:46:31 --> [calculateDamageFines] Alat ID 12 (All-in-One PC): Baik: 1, Rusak Ringan: 1, Rusak Berat: 0, Hilang: 0, Harga 11000000, Total Denda 2750000
+INFO - 2026-04-09 09:46:31 --> [processReturn] Alat ID 12 (All-in-One PC) dikembalikan dengan distribusi: baik 1, rusak ringan 1, rusak berat 0, hilang 0
+DEBUG - 2026-04-09 09:46:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 09:46:42 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 09:46:42 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 09:46:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:46:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:47:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:47:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:47:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 09:47:21 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 09:47:21 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 09:47:21 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 09:47:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:21 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 09:47:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:21 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 09:47:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:21 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 09:47:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:21 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 09:47:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:21 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 09:47:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:21 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 09:47:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:21 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 09:47:21 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:21 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 09:47:21 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 09:47:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 09:47:25 --> Fetching users with role_id: 3
+INFO - 2026-04-09 09:47:25 --> Query executed: SELECT `u`.*, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `u`.`id_role` = 3
+AND `u`.`status` = 'aktif'
+ORDER BY `u`.`nama` ASC
+INFO - 2026-04-09 09:47:25 --> Number of users found: 30
+INFO - 2026-04-09 09:47:25 --> Edit peminjaman ID: 7
+INFO - 2026-04-09 09:47:25 --> Jumlah detail alat: 1
+DEBUG - 2026-04-09 09:47:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:47:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 09:47:43 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 09:47:43 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 09:47:43 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 09:47:43 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:43 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 09:47:43 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:43 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 09:47:43 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:43 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 09:47:43 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:43 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 09:47:43 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:43 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 09:47:43 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:43 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 09:47:43 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:43 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 09:47:43 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 09:47:43 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 09:47:43 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 09:47:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:47:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:47:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-09 09:47:56 --> mysqli_sql_exception: Unknown column 'kondisi_kembali' in 'field list' in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(356): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('7', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('7')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+ERROR - 2026-04-09 09:47:56 --> mysqli_sql_exception: Table 'ukk_peminjaman_alat.activity_logs' doesn't exist in C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Models\Peminjam\History_model.php(368): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\app\Controllers\Peminjam\History.php(164): App\Models\Peminjam\History_model->ajukanPengembalian('7', '3')
+#6 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\History->ajukanPengembalian('7')
+#7 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\History))
+#8 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp 8.2  terbaru\htdocs\peminjaman alat UKK\system\rewrite.php(44): require_once('C:\\xampp 8.2  t...')
+#13 {main}
+DEBUG - 2026-04-09 09:47:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:48:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:48:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:51:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:51:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:51:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:51:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:52:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:53:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:54:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:54:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:55:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:55:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 09:55:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:01:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:01:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 10:01:40 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 10:01:40 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 10:01:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:02:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:03:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:03:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:04:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:04:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:05:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:05:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:06:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:07:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:08:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:09:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:10:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:11:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 10:12:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:40:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:49:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:49:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:49:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:49:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:49:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:49:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:49:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:49:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:49:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:54:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:54:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:54:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:57:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:58:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 15:59:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:00:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:01:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:02:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:03:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:05:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-09 16:05:37 --> ErrorException: Undefined variable $bulan
+[Method: GET, Route: petugas/reports/exportPDFPeminjaman]
+in APPPATH\Views\Petugas\laporan_peminjaman_pdf.php on line 166.
+ 1 APPPATH\Views\Petugas\laporan_peminjaman_pdf.php(166): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $bulan', 'C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\app\\Views\\Petugas\\laporan_peminjaman_pdf.php', 166)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\app\\Views\\Petugas\\laporan_peminjaman_pdf.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/laporan_peminjaman_pdf', [], true)
+ 5 APPPATH\Controllers\Petugas\Reports.php(246): view('petugas/laporan_peminjaman_pdf', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->exportPDFPeminjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 16:06:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:06:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:06:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:06:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:06:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:06:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:06:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:06:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:06:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:06:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:07:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:07:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:07:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-09 16:07:32 --> ErrorException: Undefined variable $bulan
+[Method: GET, Route: petugas/reports/exportPDFPeminjaman]
+in APPPATH\Views\Petugas\laporan_peminjaman_pdf.php on line 166.
+ 1 APPPATH\Views\Petugas\laporan_peminjaman_pdf.php(166): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $bulan', 'C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\app\\Views\\Petugas\\laporan_peminjaman_pdf.php', 166)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\app\\Views\\Petugas\\laporan_peminjaman_pdf.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/laporan_peminjaman_pdf', [], true)
+ 5 APPPATH\Controllers\Petugas\Reports.php(246): view('petugas/laporan_peminjaman_pdf', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->exportPDFPeminjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 16:07:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-09 16:07:58 --> ErrorException: Undefined variable $bulan
+[Method: GET, Route: petugas/reports/exportPDFPeminjaman]
+in APPPATH\Views\Petugas\laporan_peminjaman_pdf.php on line 166.
+ 1 APPPATH\Views\Petugas\laporan_peminjaman_pdf.php(166): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $bulan', 'C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\app\\Views\\Petugas\\laporan_peminjaman_pdf.php', 166)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\app\\Views\\Petugas\\laporan_peminjaman_pdf.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('petugas/laporan_peminjaman_pdf', [], true)
+ 5 APPPATH\Controllers\Petugas\Reports.php(246): view('petugas/laporan_peminjaman_pdf', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Petugas\Reports->exportPDFPeminjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Petugas\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 16:10:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:10:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:11:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:11:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:11:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:11:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:12:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:12:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:12:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 16:12:36 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 16:12:36 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 16:12:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:12:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:12:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:13:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:19:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:19:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:19:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 16:19:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 16:19:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 16:19:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:19:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:19:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:20:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:20:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:20:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:20:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 16:20:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 16:20:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 16:20:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:20:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:25:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:25:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:25:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:25:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:26:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-04-09 16:26:02 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_id is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+WARNING - 2026-04-09 16:26:02 --> [DEPRECATED] Creation of dynamic property App\Controllers\Peminjam\Tools::$user_nama is deprecated in APPPATH\Controllers\Peminjam\Tools.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Peminjam\Tools->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 16:26:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:26:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:26:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:26:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:26:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:27:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:27:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:27:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 16:27:31 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 16:27:31 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 16:27:31 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 16:27:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 16:27:31 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 16:27:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 16:27:31 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 16:27:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 16:27:31 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 16:27:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 16:27:31 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 16:27:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 16:27:31 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 16:27:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 16:27:31 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 16:27:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 16:27:31 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 16:27:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 16:27:31 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 16:27:31 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 16:28:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:28:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:28:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:29:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:29:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:29:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:29:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:29:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:29:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:30:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:30:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:30:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:31:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:31:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:32:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:37:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:37:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-09 16:37:42 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::affectedRows()
+[Method: POST, Route: admin/activities/clear]
+in APPPATH\Models\LogAktivitas_model.php on line 122.
+ 1 APPPATH\Controllers\Admin\Activities.php(99): App\Models\LogAktivitas_model->clearOldLogs('30')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Activities->clearOldLogs()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Activities))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp 8.2  terbaru\\htdocs\\peminjaman alat UKK\\public\\index.php')
+DEBUG - 2026-04-09 16:38:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:38:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:38:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:38:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:38:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:38:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:38:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:38:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 16:38:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:08:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:08:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:08:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:14:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:14:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:14:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:14:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:14:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:16:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:16:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:16:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:17:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:17:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:17:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:17:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:19:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:20:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:20:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:20:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:20:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:20:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:21:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:21:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:21:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:21:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:22:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:27:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:27:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:27:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:27:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:28:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:28:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:28:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:28:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:29:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:29:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:30:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:34:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:35:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:35:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:35:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:35:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:40:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:41:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:41:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:41:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:41:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:41:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:41:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:41:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:44:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:44:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:44:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:45:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:45:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:45:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:49:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:49:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:51:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:52:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:52:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:53:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:53:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:54:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:54:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:55:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:57:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:57:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 19:58:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:00:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:01:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:01:27 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:01:27 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:01:27 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:01:27 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:01:27 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:01:27 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:01:27 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:01:27 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:01:27 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:01:27 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:01:27 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:01:27 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:01:27 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:01:27 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:01:27 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:01:27 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:01:27 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:01:27 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:01:27 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:01:27 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:01:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:01:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:01:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:06:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:06:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:11:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:12:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:12:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:12:11 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:12:11 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:12:11 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:12:11 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:11 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:12:11 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:11 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:12:11 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:11 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:12:12 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:12 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:12:12 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:12 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:12:12 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:12 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:12:12 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:12 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:12:12 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:12 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:12:12 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:12:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:12:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:12:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:12:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:12:58 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:12:58 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:12:58 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:12:58 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:58 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:12:58 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:58 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:12:58 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:58 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:12:58 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:58 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:12:58 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:58 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:12:58 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:58 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:12:58 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:58 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:12:58 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:12:58 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:12:58 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:13:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:13:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:13:19 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:13:19 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:13:19 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:13:19 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:13:19 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:13:19 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:13:19 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:13:19 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:13:19 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:13:19 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:13:19 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:13:19 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:13:19 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:13:19 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:13:19 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:13:19 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:13:19 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:13:19 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:13:19 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:13:19 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:15:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:15:34 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:15:34 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:15:34 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:15:34 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:34 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:15:34 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:34 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:15:34 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:34 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:15:34 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:34 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:15:34 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:34 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:15:34 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:34 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:15:34 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:34 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:15:34 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:34 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:15:34 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:15:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:15:44 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:15:44 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:15:44 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:15:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:44 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:15:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:44 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:15:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:44 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:15:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:44 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:15:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:44 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:15:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:44 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:15:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:44 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:15:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:15:44 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:15:44 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:16:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:16:23 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:16:23 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:16:23 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:16:23 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:23 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:16:23 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:23 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:16:23 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:23 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:16:23 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:23 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:16:23 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:23 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:16:23 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:23 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:16:23 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:23 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:16:23 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:23 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:16:23 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:16:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:16:44 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:16:44 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:16:44 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:16:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:44 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:16:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:44 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:16:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:44 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:16:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:44 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:16:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:44 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:16:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:44 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:16:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:44 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:16:44 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:16:44 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:16:44 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:17:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:17:08 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:17:08 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:17:08 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:17:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:17:08 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:17:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:17:08 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:17:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:17:08 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:17:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:17:08 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:17:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:17:08 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:17:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:17:08 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:17:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:17:08 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:17:08 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:17:08 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:17:08 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:18:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:18:14 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:18:14 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:18:14 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:18:14 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:14 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:18:14 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:14 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:18:14 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:14 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:18:14 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:14 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:18:14 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:14 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:18:14 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:14 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:18:14 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:14 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:18:14 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:14 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:18:14 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:18:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 20:18:39 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 20:18:39 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 20:18:39 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 20:18:39 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:39 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 20:18:39 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:39 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 20:18:39 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:39 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 20:18:39 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:39 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 20:18:39 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:39 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 20:18:39 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:39 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 20:18:39 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:39 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 20:18:39 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 20:18:39 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 20:18:39 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 20:19:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:19:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:21:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:22:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:22:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:22:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:22:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:23:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:25:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:26:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:27:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:27:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:28:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:28:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:28:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:28:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:28:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:29:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:33:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:33:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:33:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:34:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:34:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:35:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:35:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:36:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:36:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:37:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:37:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:40:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:40:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:40:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:41:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:41:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:42:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:43:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:43:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:43:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:48:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:48:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:48:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:48:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:49:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:52:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:56:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:56:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 20:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:01:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:02:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:02:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:02:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:02:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:02:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:02:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:02:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-09 21:02:31 --> Query peminjaman: SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+ORDER BY `p`.`created_at` DESC
+INFO - 2026-04-09 21:02:31 --> Jumlah data ditemukan: 8
+INFO - 2026-04-09 21:02:31 --> Data peminjaman ID 8: User ID = 3
+INFO - 2026-04-09 21:02:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 21:02:31 --> Data peminjaman ID 7: User ID = 3
+INFO - 2026-04-09 21:02:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 21:02:31 --> Data peminjaman ID 6: User ID = 3
+INFO - 2026-04-09 21:02:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 21:02:31 --> Data peminjaman ID 5: User ID = 3
+INFO - 2026-04-09 21:02:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 21:02:31 --> Data peminjaman ID 4: User ID = 3
+INFO - 2026-04-09 21:02:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 21:02:31 --> Data peminjaman ID 3: User ID = 3
+INFO - 2026-04-09 21:02:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 21:02:31 --> Data peminjaman ID 2: User ID = 3
+INFO - 2026-04-09 21:02:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 21:02:31 --> Data peminjaman ID 1: User ID = 3
+INFO - 2026-04-09 21:02:31 --> Nama peminjam: Fauzan Nur Ramadhan
+INFO - 2026-04-09 21:02:31 --> Total peminjaman ditemukan: 8
+INFO - 2026-04-09 21:02:31 --> Sample data: Array
+(
+    [id_peminjaman] => 8
+    [id_user] => 3
+    [id_petugas_ambil] => 2
+    [tanggal_pinjam] => 2026-04-09
+    [tanggal_diambil] => 2026-04-09 09:45:21
+    [tanggal_kembali] => 2026-04-12
+    [keterangan] => 
+1 unit tidak bisa di pinjamkan
+    [qr_code_token] => 9R5PHZFF
+    [qr_token_expiry] => 2026-04-16 09:43:55
+    [status] => dipinjam
+    [status_pengambilan] => sudah
+    [created_at] => 2026-04-09 09:43:02
+    [nama_peminjam] => Fauzan Nur Ramadhan
+    [username] => peminjamfauzan
+    [details] => Array
+        (
+            [0] => Array
+                (
+                    [id_detail] => 8
+                    [id_peminjaman] => 8
+                    [id_alat] => 26
+                    [jumlah] => 2
+                    [jumlah_diambil] => 2
+                    [kondisi_saat_diambil] => baik
+                    [nama_alat] => Access Point TP-Link
+                    [kondisi] => baik
+                    [nama_kategori] => Perangkat Jaringan
+                    [stok] => 5
+                )
+
+        )
+
+    [total_items] => 1
+    [total_jumlah] => 2
+    [nama_alat] => Access Point TP-Link (2 unit)
+    [nama_kategori] => Perangkat Jaringan
+)
+
+DEBUG - 2026-04-09 21:02:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-09 21:02:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

@@ -1,0 +1,546 @@
+CRITICAL - 2026-02-06 17:00:58 --> CodeIgniter\Images\Exceptions\ImageException: The framework needs the following extension(s) installed and loaded: "GD".
+[Method: POST, Route: peminjam/profile/upload-photo]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 76.
+ 1 SYSTEMPATH\Images\Handlers\GDHandler.php(36): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('GD')
+ 2 SYSTEMPATH\Config\Services.php(351): CodeIgniter\Images\Handlers\GDHandler->__construct(Object(Config\Images))
+ 3 SYSTEMPATH\Config\BaseService.php(312): CodeIgniter\Config\Services::image('gd', Object(Config\Images), false)
+ 4 SYSTEMPATH\Config\BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic('image', [...])
+ 5 SYSTEMPATH\Config\Services.php(342): CodeIgniter\Config\BaseService::getSharedInstance('image', null, null)
+ 6 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::image()
+ 7 APPPATH\Controllers\Peminjam\Profile.php(243): CodeIgniter\Config\BaseService::__callStatic('image', [])
+ 8 APPPATH\Controllers\Peminjam\Profile.php(208): App\Controllers\Peminjam\Profile->resizeImage('C:\\xampp terbaru\\htdocs\\UKK\\public/uploads/profiles/2026/02/1770372058_175cbc4df86f59ae20ee.jpg', 300, 300)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Profile->uploadPhoto()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Profile))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 17:02:57 --> CodeIgniter\Images\Exceptions\ImageException: The framework needs the following extension(s) installed and loaded: "GD".
+[Method: POST, Route: peminjam/profile/upload-photo]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 76.
+ 1 SYSTEMPATH\Images\Handlers\GDHandler.php(36): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('GD')
+ 2 SYSTEMPATH\Config\Services.php(351): CodeIgniter\Images\Handlers\GDHandler->__construct(Object(Config\Images))
+ 3 SYSTEMPATH\Config\BaseService.php(312): CodeIgniter\Config\Services::image('gd', Object(Config\Images), false)
+ 4 SYSTEMPATH\Config\BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic('image', [...])
+ 5 SYSTEMPATH\Config\Services.php(342): CodeIgniter\Config\BaseService::getSharedInstance('image', null, null)
+ 6 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::image()
+ 7 APPPATH\Controllers\Peminjam\Profile.php(243): CodeIgniter\Config\BaseService::__callStatic('image', [])
+ 8 APPPATH\Controllers\Peminjam\Profile.php(208): App\Controllers\Peminjam\Profile->resizeImage('C:\\xampp terbaru\\htdocs\\UKK\\public/uploads/profiles/2026/02/1770372177_01bb4985905ab6864862.jpg', 300, 300)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Profile->uploadPhoto()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Profile))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 17:03:11 --> CodeIgniter\Images\Exceptions\ImageException: The framework needs the following extension(s) installed and loaded: "GD".
+[Method: POST, Route: peminjam/profile/upload-photo]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 76.
+ 1 SYSTEMPATH\Images\Handlers\GDHandler.php(36): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('GD')
+ 2 SYSTEMPATH\Config\Services.php(351): CodeIgniter\Images\Handlers\GDHandler->__construct(Object(Config\Images))
+ 3 SYSTEMPATH\Config\BaseService.php(312): CodeIgniter\Config\Services::image('gd', Object(Config\Images), false)
+ 4 SYSTEMPATH\Config\BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic('image', [...])
+ 5 SYSTEMPATH\Config\Services.php(342): CodeIgniter\Config\BaseService::getSharedInstance('image', null, null)
+ 6 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::image()
+ 7 APPPATH\Controllers\Peminjam\Profile.php(243): CodeIgniter\Config\BaseService::__callStatic('image', [])
+ 8 APPPATH\Controllers\Peminjam\Profile.php(208): App\Controllers\Peminjam\Profile->resizeImage('C:\\xampp terbaru\\htdocs\\UKK\\public/uploads/profiles/2026/02/1770372191_886ced02836d9aba90ac.jpg', 300, 300)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Profile->uploadPhoto()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Profile))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 17:13:14 --> CodeIgniter\Images\Exceptions\ImageException: The framework needs the following extension(s) installed and loaded: "GD".
+[Method: POST, Route: peminjam/profile/upload-photo]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 76.
+ 1 SYSTEMPATH\Images\Handlers\GDHandler.php(36): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('GD')
+ 2 SYSTEMPATH\Config\Services.php(351): CodeIgniter\Images\Handlers\GDHandler->__construct(Object(Config\Images))
+ 3 SYSTEMPATH\Config\BaseService.php(312): CodeIgniter\Config\Services::image('gd', Object(Config\Images), false)
+ 4 SYSTEMPATH\Config\BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic('image', [...])
+ 5 SYSTEMPATH\Config\Services.php(342): CodeIgniter\Config\BaseService::getSharedInstance('image', null, null)
+ 6 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::image()
+ 7 APPPATH\Controllers\Peminjam\Profile.php(243): CodeIgniter\Config\BaseService::__callStatic('image', [])
+ 8 APPPATH\Controllers\Peminjam\Profile.php(208): App\Controllers\Peminjam\Profile->resizeImage('C:\\xampp terbaru\\htdocs\\UKK\\public/uploads/profiles/2026/02/1770372794_32d38fca445b03971b66.jpg', 300, 300)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Profile->uploadPhoto()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Profile))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-06 17:27:06 --> Failed to resize image: The framework needs the following extension(s) installed and loaded: "GD".
+CRITICAL - 2026-02-06 17:35:58 --> ErrorException: include(dashboard_style.css): Failed to open stream: No such file or directory
+[Method: GET, Route: peminjam/profile]
+in APPPATH\Views\Peminjam\profile_view.php on line 19.
+ 1 APPPATH\Views\Peminjam\profile_view.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(dashboard_style.css): Failed to open stream: No such file or directory', 'C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\profile_view.php', 19)
+ 2 APPPATH\Views\Peminjam\profile_view.php(19): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp terbaru\\htdocs\\UKK\\app\\Views\\Peminjam\\profile_view.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Peminjam/profile_view', [], true)
+ 6 APPPATH\Controllers\Peminjam\Profile.php(36): view('Peminjam/profile_view', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Profile->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Profile))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-06 18:15:23 --> Failed to resize image: The framework needs the following extension(s) installed and loaded: "GD".
+ERROR - 2026-02-06 18:49:21 --> mysqli_sql_exception: Unknown column 'a.nama_kategori' in 'field list' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.`id_...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Peminjam\Home.php(33): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+CRITICAL - 2026-02-06 18:49:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.nama_kategori' in 'field list'
+[Method: GET, Route: peminjam/dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 2 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Peminjam\Home.php(33): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 18:49:21 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.nama_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 4 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Peminjam\Home.php(33): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 18:49:21 --> [Caused by] mysqli_sql_exception: Unknown column 'a.nama_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Peminjam\Home.php(33): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-06 18:49:30 --> mysqli_sql_exception: Unknown column 'a.nama_kategori' in 'field list' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.`id_...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Peminjam\Home.php(33): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+CRITICAL - 2026-02-06 18:49:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.nama_kategori' in 'field list'
+[Method: GET, Route: peminjam/dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 2 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Peminjam\Home.php(33): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 18:49:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.nama_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 4 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Peminjam\Home.php(33): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 18:49:30 --> [Caused by] mysqli_sql_exception: Unknown column 'a.nama_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Peminjam\Home.php(33): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-06 18:49:37 --> mysqli_sql_exception: Unknown column 'a.nama_kategori' in 'field list' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.`id_...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Peminjam\Home.php(34): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+CRITICAL - 2026-02-06 18:49:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.nama_kategori' in 'field list'
+[Method: GET, Route: peminjam/dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 2 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Peminjam\Home.php(34): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 18:49:37 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.nama_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 4 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Peminjam\Home.php(34): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 18:49:37 --> [Caused by] mysqli_sql_exception: Unknown column 'a.nama_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Peminjam\Home.php(34): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+ERROR - 2026-02-06 18:49:56 --> mysqli_sql_exception: Unknown column 'a.nama_kategori' in 'field list' in C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp terbaru\htdocs\UKK\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.`id_...', 0)
+#1 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_...')
+#2 C:\xampp terbaru\htdocs\UKK\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_...')
+#3 C:\xampp terbaru\htdocs\UKK\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_...', Array, false)
+#4 C:\xampp terbaru\htdocs\UKK\app\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp terbaru\htdocs\UKK\app\Controllers\Peminjam\Home.php(34): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+#6 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+#7 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+#8 C:\xampp terbaru\htdocs\UKK\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp terbaru\htdocs\UKK\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp terbaru\htdocs\UKK\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp terbaru\htdocs\UKK\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp terbaru\htdocs\UKK\system\rewrite.php(44): require_once('C:\\xampp terbar...')
+#13 {main}
+CRITICAL - 2026-02-06 18:49:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.nama_kategori' in 'field list'
+[Method: GET, Route: peminjam/dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 2 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Peminjam\Home.php(34): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 18:49:56 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.nama_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 4 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Peminjam\Home.php(34): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')
+CRITICAL - 2026-02-06 18:49:56 --> [Caused by] mysqli_sql_exception: Unknown column 'a.nama_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = \'selesai\'
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.`id_alat`, `a`.`nama_alat`, `a`.`nama_kategori`, SUM(dp.jumlah) as jumlah_pinjam
+FROM `detail_peminjaman` `dp`
+JOIN `alat` `a` ON `dp`.`id_alat` = `a`.`id_alat`
+JOIN `peminjaman` `p` ON `dp`.`id_peminjaman` = `p`.`id_peminjaman`
+WHERE `p`.`status` = :p.status:
+GROUP BY `dp`.`id_alat`
+ORDER BY `jumlah_pinjam` DESC
+ LIMIT 5', [...], false)
+ 5 APPPATH\Models\Peminjam\Dashboard_model.php(90): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Peminjam\Home.php(34): App\Models\Peminjam\Dashboard_model->getAlatPopuler(5)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjam\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjam\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp terbaru\\htdocs\\UKK\\public\\index.php')

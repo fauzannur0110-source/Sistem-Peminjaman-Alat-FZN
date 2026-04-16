@@ -1,0 +1,576 @@
+CRITICAL - 2026-01-24 00:49:52 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/loans/index.php"
+[Method: GET, Route: admin/loans]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/loans/index.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans/index', [], true)
+ 3 APPPATH\Controllers\Admin\Loans.php(61): view('admin/loans/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-24 00:49:57 --> mysqli_sql_exception: Unknown column 'u.email' in 'field list' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `u`.`id_...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `u`.`id_...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `u`.`id_...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Loans_model.php(236): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(71): App\Models\Loans_model->getActiveBorrowers()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->create()
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+CRITICAL - 2026-01-24 00:49:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'u.email' in 'field list'
+[Method: GET, Route: admin/loans/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`email`, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `r`.`nama_role` = :r.nama_role:
+AND `u`.`status` = :u.status:
+ORDER BY `u`.`nama` ASC', [...], false)
+ 2 APPPATH\Models\Loans_model.php(236): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Loans.php(71): App\Models\Loans_model->getActiveBorrowers()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->create()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-24 00:49:57 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'u.email' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`email`, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `r`.`nama_role` = \'peminjam\'
+AND `u`.`status` = \'aktif\'
+ORDER BY `u`.`nama` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`email`, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `r`.`nama_role` = \'peminjam\'
+AND `u`.`status` = \'aktif\'
+ORDER BY `u`.`nama` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`email`, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `r`.`nama_role` = :r.nama_role:
+AND `u`.`status` = :u.status:
+ORDER BY `u`.`nama` ASC', [...], false)
+ 4 APPPATH\Models\Loans_model.php(236): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Loans.php(71): App\Models\Loans_model->getActiveBorrowers()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-24 00:49:57 --> [Caused by] mysqli_sql_exception: Unknown column 'u.email' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`email`, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `r`.`nama_role` = \'peminjam\'
+AND `u`.`status` = \'aktif\'
+ORDER BY `u`.`nama` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`email`, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `r`.`nama_role` = \'peminjam\'
+AND `u`.`status` = \'aktif\'
+ORDER BY `u`.`nama` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`email`, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `r`.`nama_role` = \'peminjam\'
+AND `u`.`status` = \'aktif\'
+ORDER BY `u`.`nama` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `u`.`id_user`, `u`.`nama`, `u`.`username`, `u`.`email`, `r`.`nama_role`
+FROM `users` `u`
+LEFT JOIN `roles` `r` ON `r`.`id_role` = `u`.`id_role`
+WHERE `r`.`nama_role` = :r.nama_role:
+AND `u`.`status` = :u.status:
+ORDER BY `u`.`nama` ASC', [...], false)
+ 5 APPPATH\Models\Loans_model.php(236): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Loans.php(71): App\Models\Loans_model->getActiveBorrowers()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->create()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-24 00:49:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/loans/index.php"
+[Method: GET, Route: admin/loans]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/loans/index.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans/index', [], true)
+ 3 APPPATH\Controllers\Admin\Loans.php(61): view('admin/loans/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-24 00:50:01 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/loans/index.php"
+[Method: GET, Route: admin/loans]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/loans/index.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans/index', [], true)
+ 3 APPPATH\Controllers\Admin\Loans.php(61): view('admin/loans/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-24 01:06:10 --> Edit error: Invalid file: "admin/loans_edit_view.php"
+CRITICAL - 2026-01-24 01:06:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/loans_detail_view.php"
+[Method: GET, Route: admin/loans/detail/3]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/loans_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_detail_view', [], true)
+ 3 APPPATH\Controllers\Admin\Loans.php(204): view('admin/loans_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->detail('3')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-24 01:17:15 --> ErrorException: Undefined array key "stok"
+[Method: GET, Route: admin/loans/edit/3]
+in APPPATH\Views\Admin\loans_edit_view.php on line 872.
+ 1 APPPATH\Views\Admin\loans_edit_view.php(872): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stok"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\loans_edit_view.php', 872)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\loans_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(321): view('admin/loans_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-24 01:17:22 --> ErrorException: Undefined array key "stok"
+[Method: GET, Route: admin/loans/edit/3]
+in APPPATH\Views\Admin\loans_edit_view.php on line 872.
+ 1 APPPATH\Views\Admin\loans_edit_view.php(872): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stok"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\loans_edit_view.php', 872)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\loans_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(321): view('admin/loans_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+CRITICAL - 2026-01-24 01:17:29 --> ErrorException: Undefined array key "stok"
+[Method: GET, Route: admin/loans/edit/3]
+in APPPATH\Views\Admin\loans_edit_view.php on line 872.
+ 1 APPPATH\Views\Admin\loans_edit_view.php(872): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stok"', 'C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\loans_edit_view.php', 872)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp8.2\\htdocs\\latihan\\app\\Views\\Admin\\loans_edit_view.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_edit_view', [], true)
+ 5 APPPATH\Controllers\Admin\Loans.php(321): view('admin/loans_edit_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-24 01:32:20 --> Edit error: Undefined array key "stok"
+ERROR - 2026-01-24 01:43:07 --> Edit error: Undefined array key "stok"
+CRITICAL - 2026-01-24 08:32:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/loans_detail_view.php"
+[Method: GET, Route: admin/loans/detail/4]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/loans_detail_view.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/loans_detail_view', [], true)
+ 3 APPPATH\Controllers\Admin\Loans.php(205): view('admin/loans_detail_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->detail('4')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-24 08:35:58 --> Return error: Invalid file: "admin/loans_return_view.php"
+ERROR - 2026-01-24 08:36:22 --> Return error: Invalid file: "admin/loans_return_view.php"
+ERROR - 2026-01-24 08:59:34 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `peminja...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `peminja...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `peminja...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `peminja...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(383): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->update('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-24 08:59:34 --> mysqli_sql_exception: Stok alat tidak mencukupi untuk peminjaman ini in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(399): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->update('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-24 08:59:34 --> mysqli_sql_exception: Stok alat tidak mencukupi untuk peminjaman ini in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(399): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->update('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-24 08:59:34 --> Update error: Gagal mengupdate data peminjaman
+ERROR - 2026-01-24 22:51:40 --> mysqli_sql_exception: Stok alat tidak mencukupi untuk peminjaman ini in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(301): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(371): App\Models\Peminjaman_model->updatePeminjamanWithDetails('3', Array, Array)
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->update('3')
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+ERROR - 2026-01-24 22:52:00 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(331): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(352): App\Models\Peminjaman_model->getPeminjamanForEdit('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->update('3')
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#3 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(331): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(352): App\Models\Peminjaman_model->getPeminjamanForEdit('3')
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->update('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+CRITICAL - 2026-01-24 22:52:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: admin/loans/update/3]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `u`.`nama` as `nama_peminjam`, `u`.`username`, `u`.`id_user`
+FROM `peminjaman` `p`
+LEFT JOIN `users` `u` ON `u`.`id_user` = `p`.`id_user`
+WHERE `p`.`id_peminjaman` = :p.id_peminjaman:', [...], false)
+ 3 APPPATH\Models\Peminjaman_model.php(331): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Admin\Loans.php(352): App\Models\Peminjaman_model->getPeminjamanForEdit('3')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Loans->update('3')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-24 22:52:59 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(331): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(286): App\Models\Peminjaman_model->getPeminjamanForEdit('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('3')
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#3 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(331): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(286): App\Models\Peminjaman_model->getPeminjamanForEdit('3')
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-24 22:52:59 --> Edit error: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+ERROR - 2026-01-24 22:53:03 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(331): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(286): App\Models\Peminjaman_model->getPeminjamanForEdit('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('3')
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#3 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(331): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(286): App\Models\Peminjaman_model->getPeminjamanForEdit('3')
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-24 22:53:03 --> Edit error: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+ERROR - 2026-01-24 22:53:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(29): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(32): App\Models\Peminjaman_model->getPeminjamanWithDetails(NULL)
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#3 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(29): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(32): App\Models\Peminjaman_model->getPeminjamanWithDetails(NULL)
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-24 22:53:07 --> Error fetching loans: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+ERROR - 2026-01-24 22:53:19 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(331): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(286): App\Models\Peminjaman_model->getPeminjamanForEdit('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('3')
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#3 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(331): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(286): App\Models\Peminjaman_model->getPeminjamanForEdit('3')
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->edit('3')
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-24 22:53:19 --> Edit error: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+ERROR - 2026-01-24 22:53:23 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(29): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(32): App\Models\Peminjaman_model->getPeminjamanWithDetails(NULL)
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `...', Array, false)
+#3 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(29): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(32): App\Models\Peminjaman_model->getPeminjamanWithDetails(NULL)
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+ERROR - 2026-01-24 22:53:23 --> Error fetching loans: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+ERROR - 2026-01-24 22:53:29 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_peminjaman_a...', 3306, '', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Dashboard_model.php(22): CodeIgniter\Database\BaseBuilder->countAllResults()
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Home.php(29): App\Models\Dashboard_model->getDashboardStats()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#3 C:\xampp8.2\htdocs\latihan\app\Models\Dashboard_model.php(22): CodeIgniter\Database\BaseBuilder->countAllResults()
+#4 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Home.php(29): App\Models\Dashboard_model->getDashboardStats()
+#5 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#12 {main}
+CRITICAL - 2026-01-24 22:53:29 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: admin/home]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `users`
+WHERE `status` = :status:', [...], false)
+ 3 APPPATH\Models\Dashboard_model.php(22): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 4 APPPATH\Controllers\Admin\Home.php(29): App\Models\Dashboard_model->getDashboardStats()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp8.2\\htdocs\\latihan\\public\\index.php')
+ERROR - 2026-01-24 22:54:01 --> mysqli_sql_exception: Stok alat tidak mencukupi untuk peminjaman ini in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(301): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(371): App\Models\Peminjaman_model->updatePeminjamanWithDetails('4', Array, Array)
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->update('4')
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
+ERROR - 2026-01-24 22:54:15 --> mysqli_sql_exception: Stok alat tidak mencukupi untuk peminjaman ini in C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp8.2\htdocs\latihan\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\xampp8.2\htdocs\latihan\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\xampp8.2\htdocs\latihan\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\xampp8.2\htdocs\latihan\app\Models\Peminjaman_model.php(301): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp8.2\htdocs\latihan\app\Controllers\Admin\Loans.php(371): App\Models\Peminjaman_model->updatePeminjamanWithDetails('4', Array, Array)
+#6 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(933): App\Controllers\Admin\Loans->update('4')
+#7 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Loans))
+#8 C:\xampp8.2\htdocs\latihan\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp8.2\htdocs\latihan\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp8.2\htdocs\latihan\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp8.2\htdocs\latihan\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp8.2\htdocs\latihan\system\rewrite.php(44): require_once('C:\\xampp8.2\\htd...')
+#13 {main}
